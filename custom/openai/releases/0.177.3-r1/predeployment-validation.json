@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "version": "0.177.3",
+  "binary_reports": 4,
+  "exec_server_reports": 2,
+  "exec_server_hashes_match_packages": true,
+  "windows_app_root_validated": true,
+  "official_latest_rechecked": true,
+  "checked_at": "2026-12-12T17:09:54.410898+08:00"
+}

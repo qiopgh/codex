@@ -1,0 +1,19 @@
+{
+  "version": "0.177.3",
+  "revision": "openai-r1",
+  "official_tag": "rust-v0.177.3",
+  "official_commit": "58a34cdec07973026e933ce8ee6d436df11d22b9",
+  "tag_object": "2fa942ab837a7506bdaba759072956717f496a9d",
+  "draft": false,
+  "prerelease": false,
+  "rust": "1.99.1",
+  "release_url": "https://github.com/openai/codex/releases/tag/rust-v0.177.3",
+  "official_documentation": "https://learn.chatgpt.com/docs/changelog",
+  "official_documentation_mentions_version": true,
+  "previous_customization": "0.171.0-openai-r1",
+  "phase": "sources_preparing",
+  "checked_at": "2026-12-12T15:35:39.044276+08:00",
+  "build_root": "${LINUX_USER_HOME}/codex-build-0.177.3",
+  "linux_source": "${LINUX_USER_HOME}/codex-source-0.177.3-linux",
+  "windows_source": "${LINUX_USER_HOME}/codex-source-0.177.3-windows"
+}

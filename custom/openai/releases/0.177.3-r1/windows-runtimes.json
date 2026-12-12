@@ -1,0 +1,437 @@
+{
+  "checked_at": "2026-12-12T17:28:20.248885+08:00",
+  "standalone": {
+    "completed_at": "2026-12-12T17:13:59.8054361+08:00",
+    "status": "deployed",
+    "version": "codex-cli 0.177.3",
+    "path_entry": "${WINDOWS_USER_HOME}\\AppData\\Local\\Programs\\OpenAI\\Codex\\bin\\codex.exe",
+    "resolved_package": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc",
+    "backup_directory": "${CODEX_HOME}\\backups\\standalone-cli-before-0.177.3-20261212-171213",
+    "user_path": "${WINDOWS_USER_HOME}\\AppData\\Local\\Programs\\OpenAI\\Codex\\bin;${WINDOWS_USER_HOME}\\AppData\\Local\\Microsoft\\WindowsApps;D:\\Program Files\\Microsoft VS Code\\bin;${WINDOWS_USER_HOME}\\AppData\\Local\\Python\\bin",
+    "app_CODEX_CLI_PATH": "${CODEX_HOME}\\bin\\codex.exe",
+    "app_binaries_unchanged": true,
+    "standalone_junctions_unchanged": true,
+    "auto_update_version_unchanged": true,
+    "files": [
+      {
+        "relative_path": "bin/codex-code-mode-host.exe",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\bin\\codex-code-mode-host.exe",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\bin\\codex-code-mode-host.exe",
+        "sha256": "a3ce11dd2b2c6b3bbac393d0b048bbba63c346e425c291c7c0c16e92808ed247",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "bin/codex-exec-server.exe",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\bin\\codex-exec-server.exe",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\bin\\codex-exec-server.exe",
+        "sha256": "7b07a3e4b77f66dc94423b444970701916e19e83eaf4744d8583c5a3e9623a46",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "bin/codex.exe",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\bin\\codex.exe",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\bin\\codex.exe",
+        "sha256": "b3d00b4cf6d74f2125fb38fd2224b8043a1da28fe39ae7f62770e3a5db1ff907",
+        "disposition": "replaced"
+      },
+      {
+        "relative_path": "codex-package.json",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-package.json",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-package.json",
+        "sha256": "4e723a9f8d0d12c8e3da2f4a261835ce6389dcd31cd10dba3b7a8871ac606eb4",
+        "disposition": "replaced",
+        "original_package_sha256": "c8e5193ec55a155b6ff1603e5b3e9f429f3104ae6acf30a14072447c835523a7",
+        "installation_adaptation": "按原生 Windows 管理器识别安装槽位，实际编译目标记录为 GNU。"
+      },
+      {
+        "relative_path": "codex-path/rg.exe",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-path\\rg.exe",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-path\\rg.exe",
+        "sha256": "a140ac0ec5346e6aa59e13bdb09f001237632bafcede54c13b885e08efcecf64",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/codex-command-runner.exe",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\codex-command-runner.exe",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\codex-command-runner.exe",
+        "sha256": "47d1fbb52131fc65095234a8a30d9b647a0fc1e44cc7a570360f8eb93988becc",
+        "disposition": "replaced"
+      },
+      {
+        "relative_path": "codex-resources/codex-windows-sandbox-service.exe",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\codex-windows-sandbox-service.exe",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\codex-windows-sandbox-service.exe",
+        "sha256": "73ef016a38520ee91616c266db0a862f12e9e97c27afe9f20f3df715617a85b7",
+        "disposition": "replaced"
+      },
+      {
+        "relative_path": "codex-resources/codex-windows-sandbox-setup.exe",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\codex-windows-sandbox-setup.exe",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\codex-windows-sandbox-setup.exe",
+        "sha256": "9f43fdda9e2e1c6ea477919f907db1223c101bcf64f675db8c191bad94cf4903",
+        "disposition": "replaced"
+      },
+      {
+        "relative_path": "codex-resources/voice/NOTICE.md",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\NOTICE.md",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\NOTICE.md",
+        "sha256": "473fcf8ccb68ce726111d016d133f0555adba730d057591512f3f71fb46aeb6e",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/bin/codex-voice-host.exe",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\codex-voice-host.exe",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\codex-voice-host.exe",
+        "sha256": "cba086b36320ec9b661bdf53bf0fd8f58f182faf1c5990a18bb0cd66a6bd2196",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/bin/gio-2.0-0.dll",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gio-2.0-0.dll",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gio-2.0-0.dll",
+        "sha256": "e22ab69ee8e2951d1f743dd2c3774eceb70b651c334ef5dfaf611e6690fe1bde",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/bin/glib-2.0-0.dll",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\glib-2.0-0.dll",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\glib-2.0-0.dll",
+        "sha256": "b7b3b62a45a0c3fb629ce6ae6b128b8a19c7dad8668cc03e12a2200905660df7",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/bin/gmodule-2.0-0.dll",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gmodule-2.0-0.dll",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gmodule-2.0-0.dll",
+        "sha256": "2f9f8bbdd9db88787f94c93c1c62d260322b9e5280ed72ffc11e0abb898b29ec",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/bin/gobject-2.0-0.dll",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gobject-2.0-0.dll",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gobject-2.0-0.dll",
+        "sha256": "f36a08c0f94914bd6d404609919f1c3bb298e66f84d691d90c3be6030f9fd746",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/bin/gstapp-1.0-0.dll",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gstapp-1.0-0.dll",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gstapp-1.0-0.dll",
+        "sha256": "183ebae50ee923b1a4a5de15d3f78652d7572962ab2394e251cc5fb4b8d702bb",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/bin/gstapp.dll",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gstapp.dll",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gstapp.dll",
+        "sha256": "c543248b1a670440e8930f300f2677c34e1af62df1c242cc5e2346b5add6f838",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/bin/gstaudio-1.0-0.dll",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gstaudio-1.0-0.dll",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gstaudio-1.0-0.dll",
+        "sha256": "9a004a32927e94ff86bce3800c71e2b096fa63ec5869bc45d44e556acfc0184c",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/bin/gstaudioconvert.dll",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gstaudioconvert.dll",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gstaudioconvert.dll",
+        "sha256": "eb13438a87c5e8fe7f97c224a6c22a24b3b8cc09c83cd76c4754465001e30d37",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/bin/gstaudioresample.dll",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gstaudioresample.dll",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gstaudioresample.dll",
+        "sha256": "575ed34061b9e531c41f7b0c14b32bf696e720c0417b635ea5a9f5af8764d59e",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/bin/gstbase-1.0-0.dll",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gstbase-1.0-0.dll",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gstbase-1.0-0.dll",
+        "sha256": "4a6e4037e6ac5bd6aaacf564614a0bcc5bd46b765d9386e925e2b344f9b070a6",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/bin/gstcoreelements.dll",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gstcoreelements.dll",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gstcoreelements.dll",
+        "sha256": "0ab1ed627d0db3e564feb9e89b92a90e578ca3f9550439bb00922b8911bbb8df",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/bin/gstnet-1.0-0.dll",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gstnet-1.0-0.dll",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gstnet-1.0-0.dll",
+        "sha256": "01c6d57a33448ff805a7abea72e1bcf9c745f6fe20625f63401716ef67cd5dc0",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/bin/gstopus.dll",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gstopus.dll",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gstopus.dll",
+        "sha256": "e1db801060b0957c2f8f6a33e5c00d776f04d546674fec51adde28a733e777b3",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/bin/gstpbutils-1.0-0.dll",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gstpbutils-1.0-0.dll",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gstpbutils-1.0-0.dll",
+        "sha256": "a8336329764b207e7b577327b040d1f8c2703b62917764906f3d80080567a0e7",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/bin/gstreamer-1.0-0.dll",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gstreamer-1.0-0.dll",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gstreamer-1.0-0.dll",
+        "sha256": "c4427cfdf538d85890a7c788cfb3b250c2e851480282348925831aea89d2490b",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/bin/gstrtp-1.0-0.dll",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gstrtp-1.0-0.dll",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gstrtp-1.0-0.dll",
+        "sha256": "6a9e6ece616dff83fb1a0a4f045d653ebfd7d2ec9b36558f4dfcb02b05c32c3c",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/bin/gstrtp.dll",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gstrtp.dll",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gstrtp.dll",
+        "sha256": "abd5dc439d136a0785f67ec4eec2ea7ed4725332930b63ebd0d5d91fc59c0888",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/bin/gstrtpmanager.dll",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gstrtpmanager.dll",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gstrtpmanager.dll",
+        "sha256": "c60727a49b8ca4cc39e69b55ec9658cc581e3765c5e36529a706ea421695dc0c",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/bin/gsttag-1.0-0.dll",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gsttag-1.0-0.dll",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gsttag-1.0-0.dll",
+        "sha256": "db787782eb22633704097ac23783d7d6ec1c7c362c81bcff0ffc6f76ef54779c",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/bin/gstvideo-1.0-0.dll",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gstvideo-1.0-0.dll",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\gstvideo-1.0-0.dll",
+        "sha256": "a713c4dbd5e4e474cae9cdae737400c9e192f0a606576a16e72014ac6e744e66",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/bin/intl-8.dll",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\intl-8.dll",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\intl-8.dll",
+        "sha256": "b419bb7eab5dd7617c7efd40396f18cf2e66fa067b82d46e76bf47dc08f0878b",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/bin/libffi-8.dll",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\libffi-8.dll",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\libffi-8.dll",
+        "sha256": "18b45b8d94c0ce9c5d2adb2e35340343800360248b1543512fa93f3325891b85",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/bin/opus.dll",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\opus.dll",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\opus.dll",
+        "sha256": "ecd342026aa1315d441e2846aa6450570bb6974fcc5ded363b4463048177db76",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/bin/pcre2-8.dll",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\pcre2-8.dll",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\pcre2-8.dll",
+        "sha256": "4bafabc6594b535ff6c906881ce2262b31354082808c6b119a22b7c478ded299",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/bin/vcruntime140.dll",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\vcruntime140.dll",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\vcruntime140.dll",
+        "sha256": "184146852727a9db4eea06178716bec3cdbb1015c911f6b0f915b184ad7775b2",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/bin/z.dll",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\z.dll",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\bin\\z.dll",
+        "sha256": "342584b9d1b439673c50b7343b80b065814c1ba6a6d23bfb05bc33427380c2cc",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/licenses/LGPL-2.1.txt",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\licenses\\LGPL-2.1.txt",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\licenses\\LGPL-2.1.txt",
+        "sha256": "c7ce1276717604c29c5469179a2f368eac42846557be671bb52f4e16e884b2ad",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/licenses/Opus.txt",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\licenses\\Opus.txt",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\licenses\\Opus.txt",
+        "sha256": "cbd8bd07329a234413710c02b19d22c0cf78fc451882593e817130779b5455e3",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/licenses/PCRE2.md",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\licenses\\PCRE2.md",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\licenses\\PCRE2.md",
+        "sha256": "4195c519dcfe4a4ffedc4b8ccc5d49e4dd02efd5ece6b69a4fba5d20080902a9",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/licenses/libffi.txt",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\licenses\\libffi.txt",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\licenses\\libffi.txt",
+        "sha256": "e2a9b884b1c5d718efd6121457a1fbe7ece431352ca75c901260cef2e7d040e5",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/licenses/proxy-libintl.txt",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\licenses\\proxy-libintl.txt",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\licenses\\proxy-libintl.txt",
+        "sha256": "aa092600e3f475f0a55821fb9c529583d8e23e41bf0461254f02fcf94d3a32c2",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/licenses/sljit.txt",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\licenses\\sljit.txt",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\licenses\\sljit.txt",
+        "sha256": "37c7a090fc61388430d63fc97bf8a22ffce92d3ca2249aac572cfaf411d3070f",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/licenses/zlib.txt",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\licenses\\zlib.txt",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\licenses\\zlib.txt",
+        "sha256": "439c75ab12b340c5362b9d4b08ff05ec3a4d0eb7667a6fff49a9b16d8795c78e",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/manifest.json",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\manifest.json",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\manifest.json",
+        "sha256": "0967b3a418daf547b3f32b84fd54be715c1cdefc66a173fb51f3b6f48a522da7",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/runtime.json",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\runtime.json",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\runtime.json",
+        "sha256": "55ac8d74b8cddd8c88836ce31f87e0c8c1d44d3720d13cd3e2928c0dcc72fa58",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/sources.json",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\sources.json",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\sources.json",
+        "sha256": "5613f37012effc3e28cdad52a7c88b9098aaaf7aae43f3cb7199f55ffbb15908",
+        "disposition": "already_matches"
+      },
+      {
+        "relative_path": "codex-resources/voice/windows-crt.json",
+        "target": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\windows-crt.json",
+        "deployed_file": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc\\codex-resources\\voice\\windows-crt.json",
+        "sha256": "d16939bc85da395ded5411724fed84ffd36810b78d47c756cf094b0956bc3892",
+        "disposition": "already_matches"
+      }
+    ],
+    "pending_renames": [],
+    "files_currently_verified_at": "2026-12-12T17:28:20.241142+08:00",
+    "daemon_synchronized": true,
+    "default_tui_verified": true
+  },
+  "daemon": {
+    "status": "running",
+    "backend": "pid",
+    "managedCodexPath": "${CODEX_HOME}\\packages/app-server-daemon\\current\\bin\\codex.exe",
+    "managedCodexVersion": "0.177.3",
+    "socketPath": "${CODEX_HOME}\\app-server-control\\app-server-control.sock",
+    "cliVersion": "0.177.3",
+    "appServerVersion": "0.177.3",
+    "binary_sha256": "b3d00b4cf6d74f2125fb38fd2224b8043a1da28fe39ae7f62770e3a5db1ff907",
+    "sync": {
+      "source_package": "${CODEX_HOME}\\packages\\standalone\\releases\\0.177.3-x86_64-pc-windows-msvc",
+      "version": "0.177.3",
+      "actual_compiler_target": "x86_64-pc-windows-gnu",
+      "managed_install_target": "x86_64-pc-windows-msvc",
+      "standalone_metadata_sha256": "4e723a9f8d0d12c8e3da2f4a261835ce6389dcd31cd10dba3b7a8871ac606eb4",
+      "cli_sha256": "b3d00b4cf6d74f2125fb38fd2224b8043a1da28fe39ae7f62770e3a5db1ff907",
+      "backup_directory": "${CODEX_HOME}\\backups\\runtimes-before-0.177.3-20261212-153730",
+      "updated_at": "2026-12-12T17:14:50.1946248+08:00"
+    },
+    "source_pinned_to_custom_cli": true
+  },
+  "default_tui": {
+    "started": true,
+    "status_has_session": true,
+    "version": "0.177.3",
+    "server": "Local background server",
+    "provider": "openai",
+    "model": "GPT-6.1-Sol",
+    "reasoning_effort": "max",
+    "exit_code": 0,
+    "real_inference_requests": 0,
+    "account_read_bootstrap_error": false,
+    "no_active_thread_notice": false,
+    "raw_log_private": true,
+    "command": "codex --dangerously-bypass-approvals-and-sandbox",
+    "terminal": "PowerShell PTY, TERM=dumb",
+    "commands_submitted": [
+      "/status",
+      "/quit"
+    ],
+    "existing_app_not_closed": true,
+    "reasoning_matches_existing_configuration": true,
+    "status_tabs_visited": [
+      "Overview",
+      "Configuration",
+      "Session"
+    ],
+    "provider_displayed_in_status": false,
+    "provider_evidence": "现有配置与成功启动。原生状态页的 provider 字段为可选项。",
+    "probe_terminal_warning_acknowledged": true
+  },
+  "app": {
+    "entrypoint": "${CODEX_HOME}\\bin\\codex.exe",
+    "formal_version": "codex-cli 0.171.0",
+    "layout": {
+      "layoutVersion": 1,
+      "version": "0.177.3",
+      "target": "x86_64-pc-windows-gnu",
+      "variant": "codex",
+      "entrypoint": "codex.exe",
+      "execServer": "bin/codex-exec-server.exe",
+      "resourcesDir": "codex-resources",
+      "pathDir": "codex-path"
+    },
+    "pending_renames": [
+      {
+        "from": "${CODEX_HOME}\\bin\\codex-code-mode-host.new.exe",
+        "to": "${CODEX_HOME}\\bin\\codex-code-mode-host.exe"
+      },
+      {
+        "from": "${CODEX_HOME}\\bin\\codex.new.exe",
+        "to": "${CODEX_HOME}\\bin\\codex.exe"
+      }
+    ],
+    "files_verified": 50,
+    "processes_terminated": false
+  },
+  "user_path_unchanged": true,
+  "CODEX_CLI_PATH_unchanged": true,
+  "provider_config_unchanged": true,
+  "catalog_unchanged": true,
+  "config_changed_keys_during_interactive_period": [],
+  "config_note": "部署没有写入用户配置。交互期间可能更新界面偏好计数，保留当前值，不回退用户设置。",
+  "backup_directory": "${CODEX_HOME}\\backups\\runtimes-before-0.177.3-20261212-153730"
+}

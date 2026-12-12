@@ -1,0 +1,289 @@
+{
+  "official_package": {
+    "platform": "linux",
+    "name": "codex-package-x86_64-unknown-linux-musl.tar.gz",
+    "url": "https://github.com/openai/codex/releases/download/rust-v0.177.3/codex-package-x86_64-unknown-linux-musl.tar.gz",
+    "sha256": "385ad23ba6e5c83fecd3dba8e01f03b1aa3f86d183e0828a0e7af8699f0db850",
+    "size": 191809423
+  },
+  "version": "0.177.3",
+  "patch": "openai-r1",
+  "source_commit": "58a34cdec07973026e933ce8ee6d436df11d22b9",
+  "official_source_commit": "58a34cdec07973026e933ce8ee6d436df11d22b9",
+  "source_patch_sha256": "fee7f957ec0ef96812c820a6ead9dafd51ccdc2aecb42a49ea9abdf2979b1e35",
+  "customizations": [
+    "小写 openai 接受完整自定义 provider 定义"
+  ],
+  "daybreak_uses_official_implementation": true,
+  "main_target": "x86_64-unknown-linux-gnu",
+  "official_helpers_target": "x86_64-unknown-linux-musl",
+  "rust": "1.99.1",
+  "runtime_dlls": [],
+  "notes": "主程序及列出的沙箱程序为定制构建，其余资源保持同版官方原始字节。",
+  "files": [
+    {
+      "path": "bin/codex",
+      "size": 534374680,
+      "sha256": "9e607570854f034c26368a65e44d2b9a7d1e29dbfba620c355ebdad00b02c520",
+      "origin": "本机编译"
+    },
+    {
+      "path": "bin/codex-code-mode-host",
+      "size": 58931736,
+      "sha256": "3ce2ec422fe8b673d2ca02e5248c317429c8366bd85fa7f279c89a6d4612412a",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "bin/codex-exec-server",
+      "size": 78210288,
+      "sha256": "09827ab76dfc924fd07500eb3881ae658c89e144ac25e72634a2334511980672",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-package.json",
+      "size": 245,
+      "sha256": "2c6c15e6e4cb4ce69d84805158ec7835cc6a714b245b4acc1102ceb92933e089",
+      "origin": "按定制主程序架构更新的包布局元数据"
+    },
+    {
+      "path": "codex-path/rg",
+      "size": 5220648,
+      "sha256": "a60f4ad2206cb0234c077d9789231fd8a0f9895ff2e2dbbb3d2c944dc14b2613",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/bwrap",
+      "size": 492984,
+      "sha256": "da9054d94cd60449bc998be430706ccd9d3fb8a1fcde0df86cbf134150e2848a",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/NOTICE.md",
+      "size": 2403,
+      "sha256": "40097a1799441051aa0b6645cdc819cceb19be73cdd265eb602aa2b15e0b1f48",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/bin/codex-voice-host",
+      "size": 41757712,
+      "sha256": "a5f3dbc3c6ce7c0ce62fd0b125de26795a53cb95a8a24b0dc6b49d49fd4edf9a",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/lib/gstreamer-1.0/libgstapp.so",
+      "size": 6488,
+      "sha256": "ab9af101a1f3eb25388272b21dd4e92b251bf044057fc362aeb8496ce0a36ab6",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/lib/gstreamer-1.0/libgstaudioconvert.so",
+      "size": 41040,
+      "sha256": "a62b161822d2af52408d84a8c76803008a31d895f58c7528d5d68e770c129adf",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/lib/gstreamer-1.0/libgstaudioresample.so",
+      "size": 35248,
+      "sha256": "83f0e5a9218e8d2e94081d7a30f27ff32d099b74035233c4b0e50bb8e3ff4f1c",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/lib/gstreamer-1.0/libgstcoreelements.so",
+      "size": 479464,
+      "sha256": "3abe2d248d078fb5cbacd8aa0ed3a82254e3aa2907e79159d916313c88762c20",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/lib/gstreamer-1.0/libgstopus.so",
+      "size": 73496,
+      "sha256": "12d2fda84dcdabf805ee475d9d0ed896cb399b8997d2f28fa3bc6773623dd305",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/lib/gstreamer-1.0/libgstrtp.so",
+      "size": 759304,
+      "sha256": "5805bf6736d9a1778add0e68bc81fe806530364dc5cf5a5a892344ca089878ef",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/lib/gstreamer-1.0/libgstrtpmanager.so",
+      "size": 563976,
+      "sha256": "794947cba508e3c7d1b621039b2846404ee66d481e0a89073a835840dbdedd41",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/lib/libffi.so.8",
+      "size": 63088,
+      "sha256": "9343712fef5adb7f0d00b6f9c96d3b76c7eaed0ff3f96b1db665c221e68c2c7c",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/lib/libgio-2.0.so.0",
+      "size": 2336176,
+      "sha256": "300da13473b414b7956f69b465a54fee4461e30fff92faf5fc6a23704e253502",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/lib/libglib-2.0.so.0",
+      "size": 1520592,
+      "sha256": "1938fd3a78c50c78b4ef6154a3e291d2d09b2e3d55a4dbadc9be2b25fdeabcab",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/lib/libgmodule-2.0.so.0",
+      "size": 15736,
+      "sha256": "7520edd39179d8974ee9fec7853ea1e39186ed34db2ccac82d1bde4e4a1cc786",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/lib/libgobject-2.0.so.0",
+      "size": 455408,
+      "sha256": "a89df26a1d2771e75c70c0e589edd1774761f58215975dd78c97d1a094bb47a2",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/lib/libgstallocators-1.0.so.0",
+      "size": 30352,
+      "sha256": "fef6a180330ee12349b3079eb7c1a0a8469a07a465f6bb4c24c5a2ad9e1248a7",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/lib/libgstapp-1.0.so.0",
+      "size": 106128,
+      "sha256": "5bc511ef6b5665bc5d35c24d1ad786716f63ed71852ed1613449fcedf3d24a79",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/lib/libgstaudio-1.0.so.0",
+      "size": 637664,
+      "sha256": "3f48d9969a193292bec2080d3965783da129c8035e812a77c93a861037eaeb90",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/lib/libgstbase-1.0.so.0",
+      "size": 573472,
+      "sha256": "f4a7b0593632740489966362ac1bd6bff6cb91c9bfea13cf59d45344f496ca05",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/lib/libgstnet-1.0.so.0",
+      "size": 74160,
+      "sha256": "da53d0577d1cf6cd97846590456fd1e0de09e9bbfb050438fcd102314dad524d",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/lib/libgstpbutils-1.0.so.0",
+      "size": 323208,
+      "sha256": "d61f8ebdc5f038055bf3096e7319dbbda593365fdd3e1bc17689dfd4cc51f02a",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/lib/libgstreamer-1.0.so.0",
+      "size": 1582984,
+      "sha256": "816f53512318e5c4d4facfed894268bb3e5441f251f8d1fd32b9ab490624463c",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/lib/libgstrtp-1.0.so.0",
+      "size": 211696,
+      "sha256": "3f77059265e9aa28524e8230a9a7c1a88baf430ef31d0d4e49d05fb066112cac",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/lib/libgsttag-1.0.so.0",
+      "size": 273992,
+      "sha256": "85d98b371a86ea194716ff08f5b1da99032612f9a0f0afd7dbac938f8f83cf0c",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/lib/libgstvideo-1.0.so.0",
+      "size": 1006016,
+      "sha256": "3e4690877c63b07aea2bf77e4db28f9b24fadba5d944a51a4fd8aeaff91d7786",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/lib/libintl.so.8",
+      "size": 6304,
+      "sha256": "52508cf6dadff7cc431dd76d1f36754eb4184f56a49f93442f1a48bcb240df20",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/lib/libopus.so.0",
+      "size": 563184,
+      "sha256": "dcee970fbc71816582cff825505712055fd7039050e641babbaed46af251801c",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/lib/libpcre2-8.so.0",
+      "size": 441864,
+      "sha256": "6d589f935f093df4fbcebf01b7f8afa997378f4a4ac5fd0a76e0c5f604af64b7",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/lib/libz.so.1",
+      "size": 110112,
+      "sha256": "7088b2cc0f2812f6617666d851bd779925de4350a87ef0a288bbedda87e76083",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/licenses/LGPL-2.1.txt",
+      "size": 26431,
+      "sha256": "ad2eec519ebd4b5df86ea84dff24ae3bfa2edea846a703b58902dd221ae375db",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/licenses/Opus.txt",
+      "size": 1945,
+      "sha256": "01e1167d54a096d123cf6dfbbeb19587278845c6481d2d66d545669846079551",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/licenses/PCRE2.md",
+      "size": 4011,
+      "sha256": "197d8a73ffee0d6b09adba2f9c677b5f5aede24edf89258a68e48248d010d811",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/licenses/libffi.txt",
+      "size": 1132,
+      "sha256": "17b64dc60f3b6897a60f971e288b973f655c2edcdf08b25f3c3dd5549857881c",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/licenses/proxy-libintl.txt",
+      "size": 25292,
+      "sha256": "d245807f90032872d1438d741ed21e2490e1175dc8aa3afa5ddb6c8e529b58e5",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/licenses/sljit.txt",
+      "size": 1444,
+      "sha256": "5f216505c0f6ea3273caec89e766eef93cdeb7bbb0c429f9360116d7c938feeb",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/licenses/zlib.txt",
+      "size": 1002,
+      "sha256": "e32ff4e00d9d94930537635291da39e7e612703334bf6fde8c7f1686fe8a45a2",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/manifest.json",
+      "size": 4768,
+      "sha256": "bc0e7051901e71ad01b22ccadf77c1b8d30c73f0b26d6d361370f15c739029dc",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/runtime.json",
+      "size": 13941,
+      "sha256": "d10eb5d30a0067b2b19031b919e3e66b7e0d2538f72cadb5695fb468ffd433ef",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/sources.json",
+      "size": 4911,
+      "sha256": "5613f37012effc3e28cdad52a7c88b9098aaaf7aae43f3cb7199f55ffbb15908",
+      "origin": "同版官方配套包"
+    }
+  ]
+}

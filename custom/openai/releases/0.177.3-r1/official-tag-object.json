@@ -1,0 +1,24 @@
+{
+  "node_id": "TA_kwDOOYsS4doAKDJmYTk0MmFiODM3YTc1MDZiZGFiYTc1OTA3Mjk1NjcxN2Y0OTZhOWQ",
+  "sha": "2fa942ab837a7506bdaba759072956717f496a9d",
+  "url": "https://api.github.com/repos/openai/codex/git/tags/2fa942ab837a7506bdaba759072956717f496a9d",
+  "tagger": {
+    "name": "andrewgu-oai",
+    "email": "andrewgu@openai.com",
+    "date": "2026-12-11T21:28:50Z"
+  },
+  "object": {
+    "sha": "58a34cdec07973026e933ce8ee6d436df11d22b9",
+    "type": "commit",
+    "url": "https://api.github.com/repos/openai/codex/git/commits/58a34cdec07973026e933ce8ee6d436df11d22b9"
+  },
+  "tag": "rust-v0.177.3",
+  "message": "Release 0.177.3",
+  "verification": {
+    "verified": false,
+    "reason": "unsigned",
+    "signature": null,
+    "payload": null,
+    "verified_at": null
+  }
+}

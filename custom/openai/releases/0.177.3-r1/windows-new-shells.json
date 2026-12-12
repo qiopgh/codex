@@ -1,0 +1,19 @@
+{
+  "passed": true,
+  "new_shell_processes": [
+    {
+      "shell_version": "5.1.26100.10248",
+      "command": "${WINDOWS_USER_HOME}\\AppData\\Local\\Programs\\OpenAI\\Codex\\bin\\codex.exe",
+      "version": "codex-cli 0.177.3",
+      "sha256": "b3d00b4cf6d74f2125fb38fd2224b8043a1da28fe39ae7f62770e3a5db1ff907"
+    },
+    {
+      "shell_version": "7.7.0",
+      "command": "${WINDOWS_USER_HOME}\\AppData\\Local\\Programs\\OpenAI\\Codex\\bin\\codex.exe",
+      "version": "codex-cli 0.177.3",
+      "sha256": "b3d00b4cf6d74f2125fb38fd2224b8043a1da28fe39ae7f62770e3a5db1ff907"
+    }
+  ],
+  "user_path_modified": false,
+  "checked_at": "2026-12-12T17:14:19.156463+08:00"
+}

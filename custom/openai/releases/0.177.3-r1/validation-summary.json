@@ -1,0 +1,924 @@
+{
+  "version": "0.177.3",
+  "revision": "openai-r1",
+  "official_tag": "rust-v0.177.3",
+  "official_commit": "58a34cdec07973026e933ce8ee6d436df11d22b9",
+  "source": {
+    "passed": true,
+    "base_commit": "58a34cdec07973026e933ce8ee6d436df11d22b9",
+    "revision": "openai-r1",
+    "changed_files": [
+      "codex-rs/Cargo.lock",
+      "codex-rs/app-server/src/config_manager_service_tests.rs",
+      "codex-rs/cloud-config/src/service_tests.rs",
+      "codex-rs/config/src/config_toml.rs",
+      "codex-rs/config/src/model_provider_requirements_tests.rs",
+      "codex-rs/core/config.schema.json",
+      "codex-rs/core/tests/suite/builtin_model_catalog.rs",
+      "codex-rs/model-provider-info/src/lib.rs",
+      "codex-rs/model-provider-info/src/model_provider_info_tests.rs",
+      "justfile"
+    ],
+    "official_native_paths_byte_identical": {
+      "codex-rs/app-server/src/request_processors/catalog_processor.rs": true,
+      "codex-rs/app-server/src/request_processors/turn_processor.rs": true,
+      "codex-rs/core/src/client.rs": true,
+      "codex-rs/app-server/src/request_processors/account_processor/gateway_oauth.rs": true,
+      "codex-rs/app-server/src/config_manager_service_model_providers.rs": true,
+      "codex-rs/app-server/src/config_manager_service_provider_write.rs": true,
+      "codex-rs/app-server-protocol/src/protocol/v2/model_provider.rs": true,
+      "codex-rs/core/src/session/mod.rs": true,
+      "codex-rs/config/src/thread_config.rs": true,
+      "codex-rs/config/src/thread_config/remote.rs": true,
+      "codex-rs/core/src/cyber_access_program.rs": true,
+      "codex-rs/state/src/migrations.rs": true,
+      "codex-rs/install-context/src/lib.rs": true,
+      "codex-rs/model-provider-info/src/capabilities.rs": true,
+      "codex-rs/model-provider-info/src/oauth_session.rs": true,
+      "codex-rs/model-provider-info/src/gateway_oauth.rs": true,
+      "codex-rs/model-provider/src/amazon_bedrock/mod.rs": true,
+      "codex-rs/model-provider/src/gcp/mod.rs": true,
+      "codex-rs/model-provider/src/catalog_factory.rs": true,
+      "codex-rs/model-provider/src/models_endpoint.rs": true,
+      "codex-rs/model-provider/src/request_setup.rs": true,
+      "codex-rs/model-provider/src/gateway_auth.rs": true,
+      "codex-rs/model-provider/src/gateway_export.rs": true,
+      "codex-rs/models-manager/src/catalog.rs": true,
+      "codex-rs/models-manager/models.json": true,
+      "codex-rs/core/src/compact_remote_v2_attempt.rs": true,
+      "codex-rs/core/src/session/step_context.rs": true,
+      "codex-rs/core/src/session/turn.rs": true,
+      "codex-rs/core/src/session/world_state.rs": true,
+      "codex-rs/features/src/lib.rs": true,
+      "codex-rs/model-provider/src/usage_endpoint.rs": true,
+      "codex-rs/app-server/src/request_processors/account_processor.rs": true,
+      "codex-rs/config/src/requirements_layers/gateway.rs": true,
+      "codex-rs/config/src/thread_config/proto/codex.thread_config.v1.proto": true,
+      "codex-rs/config/src/thread_config/proto/codex.thread_config.v1.rs": true
+    },
+    "compat_config_and_code_absent": true,
+    "internal_metadata_not_configurable": true,
+    "patch_applies_to_clean_index": true,
+    "usage_url_schema_and_native_validation_preserved": true,
+    "builtin_auth_name_classification_preserved": true,
+    "patch_sha256": "fee7f957ec0ef96812c820a6ead9dafd51ccdc2aecb42a49ea9abdf2979b1e35",
+    "source_hashes": {
+      "codex-rs/Cargo.lock": "65c0f74aa70fa209494a5e36fe77c858ed334d95af9ef06d6eec93e7aeb39733",
+      "codex-rs/app-server/src/config_manager_service_tests.rs": "f29e20997b1fdd6bc979e9e82dde1c5537043c170d3decea93676f2bdb735685",
+      "codex-rs/cloud-config/src/service_tests.rs": "dc2e88fe3cefee7c00415ba03a059dda34b493a988cd9e0bee7ad38287e9ac2c",
+      "codex-rs/config/src/config_toml.rs": "f75a9dbd45549dd2dd47c0737d46df14641e8a13fd623595a4f42a5452f4e729",
+      "codex-rs/config/src/model_provider_requirements_tests.rs": "407c4ba823352d50ab067a819e532cca48645ae864d2dc4c661cf691eda32bb5",
+      "codex-rs/core/config.schema.json": "005e8b597ede9471f435fa7362e2e616e05cb0a57103090049ae1ef2c5b98328",
+      "codex-rs/core/tests/suite/builtin_model_catalog.rs": "925a3b78428ec384038866ccf9313c8ca3f0508aacb0907b6dbdc70783830383",
+      "codex-rs/model-provider-info/src/lib.rs": "6b6b84012701822e20cee891eaa352ccdd421e844182c35baf1f91481ff020ff",
+      "codex-rs/model-provider-info/src/model_provider_info_tests.rs": "b6ac701cdad8e5bf0053cf54714af2d98bd5210a25d26df632d4d2574ff83324",
+      "justfile": "356f6e5ba71882030a1d6b322db4efce9c603b36ab9b3f2978d233713cd27015"
+    }
+  },
+  "source_preparation": {
+    "version": "0.177.3",
+    "revision": "openai-r1",
+    "previous_custom_commit": "7bfba0d0a8006509e02449df15a5c6130b2a97d0",
+    "previous_official_commit": "ccf9be8cc458bd6b8336fe84d68d8893f2691a5e",
+    "base_commit": "58a34cdec07973026e933ce8ee6d436df11d22b9",
+    "sources": [
+      "${LINUX_USER_HOME}/codex-source-0.177.3-linux",
+      "${LINUX_USER_HOME}/codex-source-0.177.3-windows"
+    ],
+    "files": [
+      {
+        "path": "codex-rs/config/src/config_toml.rs",
+        "upstream_changed": true,
+        "three_way_merge": "clean",
+        "semantic_adaptations": [],
+        "sha256": "f75a9dbd45549dd2dd47c0737d46df14641e8a13fd623595a4f42a5452f4e729"
+      },
+      {
+        "path": "codex-rs/config/src/model_provider_requirements_tests.rs",
+        "upstream_changed": false,
+        "three_way_merge": "clean",
+        "semantic_adaptations": [],
+        "sha256": "407c4ba823352d50ab067a819e532cca48645ae864d2dc4c661cf691eda32bb5"
+      },
+      {
+        "path": "codex-rs/app-server/src/config_manager_service_tests.rs",
+        "upstream_changed": true,
+        "three_way_merge": "clean",
+        "semantic_adaptations": [],
+        "sha256": "f29e20997b1fdd6bc979e9e82dde1c5537043c170d3decea93676f2bdb735685"
+      },
+      {
+        "path": "codex-rs/model-provider-info/src/lib.rs",
+        "upstream_changed": true,
+        "three_way_merge": "clean",
+        "semantic_adaptations": [],
+        "sha256": "6b6b84012701822e20cee891eaa352ccdd421e844182c35baf1f91481ff020ff"
+      },
+      {
+        "path": "codex-rs/model-provider-info/src/model_provider_info_tests.rs",
+        "upstream_changed": true,
+        "three_way_merge": "clean",
+        "semantic_adaptations": [
+          "沿用完整定义回归，加入 usage_url 并调用原生校验，验证新增字段可保留。"
+        ],
+        "sha256": "b6ac701cdad8e5bf0053cf54714af2d98bd5210a25d26df632d4d2574ff83324"
+      },
+      {
+        "path": "codex-rs/cloud-config/src/service_tests.rs",
+        "upstream_changed": true,
+        "three_way_merge": "clean",
+        "semantic_adaptations": [],
+        "sha256": "dc2e88fe3cefee7c00415ba03a059dda34b493a988cd9e0bee7ad38287e9ac2c"
+      },
+      {
+        "path": "codex-rs/core/tests/suite/builtin_model_catalog.rs",
+        "upstream_changed": false,
+        "three_way_merge": "clean",
+        "semantic_adaptations": [],
+        "sha256": "925a3b78428ec384038866ccf9313c8ca3f0508aacb0907b6dbdc70783830383"
+      }
+    ],
+    "manual_conflicts_resolved": 0,
+    "native_cyber_capability_and_oauth_boundaries_preserved": true,
+    "gcp_validation_and_merge_preserved": true,
+    "internal_metadata_not_configurable": true,
+    "daybreak_compat_removed_in_previous_revision": true,
+    "only_provider_customization_ported": true,
+    "new_usage_url_validation_preserved": true,
+    "builtin_auth_name_classification_preserved": true,
+    "upstream_provider_changes": [
+      "usage_url 字段及原生端点和认证限制",
+      "uses_builtin_auth 名称分类",
+      "Azure 名称识别",
+      "Bedrock GPT-6.3 Astra 常量"
+    ]
+  },
+  "selected_rust_checks": {
+    "status": "passed",
+    "command": [
+      "just",
+      "test",
+      "--release",
+      "--locked",
+      "-p",
+      "codex-model-provider-info",
+      "-p",
+      "codex-config",
+      "-p",
+      "codex-model-provider",
+      "-p",
+      "codex-app-server",
+      "-p",
+      "codex-state",
+      "-p",
+      "codex-cloud-config",
+      "-p",
+      "codex-core",
+      "--lib",
+      "--test",
+      "all",
+      "-E",
+      "package(codex-model-provider-info) | (package(codex-config) & test(model_provider)) | test(gcp_provider_) | test(capability_overrides_preserve_unspecified_provider_defaults) | test(openai_provider_override_is_writable) | test(model_provider_list_checks_builtin_configuration_fields) | (package(codex-state) & (test(sqlite) | test(attached_thread_discovery) | test(migrations::tests::))) | test(invalid_requirements_do_not_replace_cached_bundle) | test(custom_openai_catalog_preserves_inference_routing)"
+    ],
+    "started_at_utc": "2026-12-12T08:32:47.881595+00:00",
+    "test_home_root": "${LINUX_USER_HOME}/codex-build-0.177.3/release-test-homes",
+    "test_only_patch": "release-test-home.patch",
+    "test_only_patch_sha256": "0867ff0960dcf9c9be9d030ac93847c0011c5e3c2dc28ad669af490d3f6110fc",
+    "exit_code": 0,
+    "source_unchanged": true,
+    "test_only_patch_restored": true,
+    "completed_at_utc": "2026-12-12T09:08:57.445486+00:00",
+    "test_summary": {
+      "run": 108,
+      "passed": 108,
+      "skipped": 10114
+    }
+  },
+  "historical_app_ssh_ab": {
+    "passed": true,
+    "date": "2026-10-22",
+    "timezone": "Asia/Shanghai",
+    "app_version": "26.1016.6573.0",
+    "cli_version_during_test": "0.163.0",
+    "connection": "实际 Codex App 的 SSH 连接",
+    "model": "gpt-6-sol",
+    "synthetic_marker_present": false,
+    "enabled_request": {
+      "access_programs": {
+        "cyber": "daybreak_blue"
+      },
+      "http_status": 200
+    },
+    "disabled_request": {
+      "access_programs": {
+        "cyber": "standard"
+      },
+      "http_status": 200
+    },
+    "scope": "用户手动操作 App 开关并发送消息，捕获实际 HTTP 请求；不据此推断上游最终执行档位或额外授权范围",
+    "historical_evidence": true,
+    "retested_on_current_version": false
+  },
+  "real_upstream_inference_this_version": false,
+  "binary_validation": {
+    "windows-validation": {
+      "passed": true,
+      "sha256": "b3d00b4cf6d74f2125fb38fd2224b8043a1da28fe39ae7f62770e3a5db1ff907",
+      "checks": [
+        "custom_provider_capability_overrides",
+        "initialize_and_custom_openai_config",
+        "paginated_real_model_list_without_synthetic_marker",
+        "native_daybreak_availability_metadata_preserved",
+        "native_model_provider_list_preserves_openai_classification",
+        "runtime_internal_fields_and_legacy_compat_absent",
+        "custom_openai_definition_is_writable",
+        "configured_models_blue_standard_and_custom_transport",
+        "real_code_mode_host_execution_without_fallback",
+        "code_mode_exec_command",
+        "restarted_model_list_has_no_synthetic_marker",
+        "persisted_thread_resume",
+        "catalog_unchanged",
+        "real_red_catalog_metadata_preserved",
+        "upstream_api_key_program_gate_preserved",
+        "api_key_default_program_forwarding",
+        "provider_explicit_cyber_disabled_omits_program"
+      ],
+      "inference_requests": 29,
+      "database_copies": [
+        {
+          "database": "goals_1.sqlite",
+          "old_migrations": 2,
+          "new_migrations": 2,
+          "added_versions": [],
+          "integrity": "ok"
+        },
+        {
+          "database": "logs_2.sqlite",
+          "old_migrations": 2,
+          "new_migrations": 2,
+          "added_versions": [],
+          "integrity": "ok"
+        },
+        {
+          "database": "memories_1.sqlite",
+          "old_migrations": 2,
+          "new_migrations": 2,
+          "added_versions": [],
+          "integrity": "ok"
+        },
+        {
+          "database": "memories_v2_1.sqlite",
+          "old_migrations": 2,
+          "new_migrations": 2,
+          "added_versions": [],
+          "integrity": "ok"
+        },
+        {
+          "database": "queue_1.sqlite",
+          "old_migrations": 2,
+          "new_migrations": 2,
+          "added_versions": [],
+          "integrity": "ok"
+        },
+        {
+          "database": "state_5.sqlite",
+          "old_migrations": 64,
+          "new_migrations": 64,
+          "added_versions": [],
+          "integrity": "ok"
+        },
+        {
+          "database": "thread_history_1.sqlite",
+          "old_migrations": 9,
+          "new_migrations": 10,
+          "added_versions": [
+            10
+          ],
+          "integrity": "ok"
+        }
+      ],
+      "validation_boundaries": {
+        "managed_policy": {
+          "disable_env": "CODEX_APP_SERVER_DISABLE_MANAGED_CONFIG",
+          "disable_env_effective_for_release": false,
+          "note": "该环境变量仅在 debug 构建生效；本次 release 验证仍受实际系统 managed policy 约束。"
+        },
+        "explicit_cyber_programs": {
+          "native_behavior": "0.177.3 原生实现先检查 provider 是否支持 Cyber 程序，再转发显式程序选择，由上游裁决模型支持与账号授权；不会仅按本地模型目录拒绝 Blue。",
+          "provider_capability": "未配置 capabilities.cyber_access_programs 时，小写 openai 默认支持；显式 false 会省略程序字段，其他 provider 默认不支持。API-key 会话另受 api_key_cyber_access_programs 功能门槛约束。",
+          "upstream_authorization_tested": false
+        }
+      },
+      "code_mode_host": {
+        "path": "${WORKSPACE}\\outputs\\codex-0.177.3\\codex-0.177.3-openai-r1-windows-x86_64\\bin\\codex-code-mode-host.exe",
+        "sha256": "a3ce11dd2b2c6b3bbac393d0b048bbba63c346e425c291c7c0c16e92808ed247",
+        "fallback_disabled": true
+      }
+    },
+    "windows-websocket-validation": {
+      "passed": true,
+      "sha256": "b3d00b4cf6d74f2125fb38fd2224b8043a1da28fe39ae7f62770e3a5db1ff907",
+      "checks": [
+        "custom_provider_capability_overrides",
+        "initialize_and_custom_openai_config",
+        "paginated_real_model_list_without_synthetic_marker",
+        "native_daybreak_availability_metadata_preserved",
+        "native_model_provider_list_preserves_openai_classification",
+        "runtime_internal_fields_and_legacy_compat_absent",
+        "custom_openai_definition_is_writable",
+        "configured_models_blue_standard_and_custom_transport",
+        "real_code_mode_host_execution_without_fallback",
+        "code_mode_exec_command",
+        "restarted_model_list_has_no_synthetic_marker",
+        "persisted_thread_resume",
+        "catalog_unchanged",
+        "real_red_catalog_metadata_preserved",
+        "upstream_api_key_program_gate_preserved",
+        "api_key_default_program_forwarding",
+        "provider_explicit_cyber_disabled_omits_program"
+      ],
+      "inference_requests": 29,
+      "database_copies": [
+        {
+          "database": "goals_1.sqlite",
+          "old_migrations": 2,
+          "new_migrations": 2,
+          "added_versions": [],
+          "integrity": "ok"
+        },
+        {
+          "database": "logs_2.sqlite",
+          "old_migrations": 2,
+          "new_migrations": 2,
+          "added_versions": [],
+          "integrity": "ok"
+        },
+        {
+          "database": "memories_1.sqlite",
+          "old_migrations": 2,
+          "new_migrations": 2,
+          "added_versions": [],
+          "integrity": "ok"
+        },
+        {
+          "database": "memories_v2_1.sqlite",
+          "old_migrations": 2,
+          "new_migrations": 2,
+          "added_versions": [],
+          "integrity": "ok"
+        },
+        {
+          "database": "queue_1.sqlite",
+          "old_migrations": 2,
+          "new_migrations": 2,
+          "added_versions": [],
+          "integrity": "ok"
+        },
+        {
+          "database": "state_5.sqlite",
+          "old_migrations": 64,
+          "new_migrations": 64,
+          "added_versions": [],
+          "integrity": "ok"
+        },
+        {
+          "database": "thread_history_1.sqlite",
+          "old_migrations": 9,
+          "new_migrations": 10,
+          "added_versions": [
+            10
+          ],
+          "integrity": "ok"
+        }
+      ],
+      "validation_boundaries": {
+        "managed_policy": {
+          "disable_env": "CODEX_APP_SERVER_DISABLE_MANAGED_CONFIG",
+          "disable_env_effective_for_release": false,
+          "note": "该环境变量仅在 debug 构建生效；本次 release 验证仍受实际系统 managed policy 约束。"
+        },
+        "explicit_cyber_programs": {
+          "native_behavior": "0.177.3 原生实现先检查 provider 是否支持 Cyber 程序，再转发显式程序选择，由上游裁决模型支持与账号授权；不会仅按本地模型目录拒绝 Blue。",
+          "provider_capability": "未配置 capabilities.cyber_access_programs 时，小写 openai 默认支持；显式 false 会省略程序字段，其他 provider 默认不支持。API-key 会话另受 api_key_cyber_access_programs 功能门槛约束。",
+          "upstream_authorization_tested": false
+        }
+      },
+      "code_mode_host": {
+        "path": "${WORKSPACE}\\outputs\\codex-0.177.3\\codex-0.177.3-openai-r1-windows-x86_64\\bin\\codex-code-mode-host.exe",
+        "sha256": "a3ce11dd2b2c6b3bbac393d0b048bbba63c346e425c291c7c0c16e92808ed247",
+        "fallback_disabled": true
+      }
+    },
+    "linux-validation": {
+      "passed": true,
+      "sha256": "9e607570854f034c26368a65e44d2b9a7d1e29dbfba620c355ebdad00b02c520",
+      "checks": [
+        "custom_provider_capability_overrides",
+        "initialize_and_custom_openai_config",
+        "paginated_real_model_list_without_synthetic_marker",
+        "native_daybreak_availability_metadata_preserved",
+        "native_model_provider_list_preserves_openai_classification",
+        "runtime_internal_fields_and_legacy_compat_absent",
+        "custom_openai_definition_is_writable",
+        "configured_models_blue_standard_and_custom_transport",
+        "real_code_mode_host_execution_without_fallback",
+        "code_mode_exec_command",
+        "restarted_model_list_has_no_synthetic_marker",
+        "persisted_thread_resume",
+        "catalog_unchanged",
+        "real_red_catalog_metadata_preserved",
+        "upstream_api_key_program_gate_preserved",
+        "api_key_default_program_forwarding",
+        "provider_explicit_cyber_disabled_omits_program"
+      ],
+      "inference_requests": 29,
+      "database_copies": [
+        {
+          "database": "goals_1.sqlite",
+          "old_migrations": 2,
+          "new_migrations": 2,
+          "added_versions": [],
+          "integrity": "ok"
+        },
+        {
+          "database": "logs_2.sqlite",
+          "old_migrations": 2,
+          "new_migrations": 2,
+          "added_versions": [],
+          "integrity": "ok"
+        },
+        {
+          "database": "memories_1.sqlite",
+          "old_migrations": 2,
+          "new_migrations": 2,
+          "added_versions": [],
+          "integrity": "ok"
+        },
+        {
+          "database": "queue_1.sqlite",
+          "old_migrations": 2,
+          "new_migrations": 2,
+          "added_versions": [],
+          "integrity": "ok"
+        },
+        {
+          "database": "state_5.sqlite",
+          "old_migrations": 64,
+          "new_migrations": 64,
+          "added_versions": [],
+          "integrity": "ok"
+        },
+        {
+          "database": "thread_history_1.sqlite",
+          "old_migrations": 9,
+          "new_migrations": 10,
+          "added_versions": [
+            10
+          ],
+          "integrity": "ok"
+        }
+      ],
+      "validation_boundaries": {
+        "managed_policy": {
+          "disable_env": "CODEX_APP_SERVER_DISABLE_MANAGED_CONFIG",
+          "disable_env_effective_for_release": false,
+          "note": "该环境变量仅在 debug 构建生效；本次 release 验证仍受实际系统 managed policy 约束。"
+        },
+        "explicit_cyber_programs": {
+          "native_behavior": "0.177.3 原生实现先检查 provider 是否支持 Cyber 程序，再转发显式程序选择，由上游裁决模型支持与账号授权；不会仅按本地模型目录拒绝 Blue。",
+          "provider_capability": "未配置 capabilities.cyber_access_programs 时，小写 openai 默认支持；显式 false 会省略程序字段，其他 provider 默认不支持。API-key 会话另受 api_key_cyber_access_programs 功能门槛约束。",
+          "upstream_authorization_tested": false
+        }
+      },
+      "code_mode_host": {
+        "path": "${LINUX_USER_HOME}/codex-build-0.177.3/archive-validation/codex-0.177.3-openai-r1-linux-x86_64/bin/codex-code-mode-host",
+        "sha256": "3ce2ec422fe8b673d2ca02e5248c317429c8366bd85fa7f279c89a6d4612412a",
+        "fallback_disabled": true
+      }
+    },
+    "linux-websocket-validation": {
+      "passed": true,
+      "sha256": "9e607570854f034c26368a65e44d2b9a7d1e29dbfba620c355ebdad00b02c520",
+      "checks": [
+        "custom_provider_capability_overrides",
+        "initialize_and_custom_openai_config",
+        "paginated_real_model_list_without_synthetic_marker",
+        "native_daybreak_availability_metadata_preserved",
+        "native_model_provider_list_preserves_openai_classification",
+        "runtime_internal_fields_and_legacy_compat_absent",
+        "custom_openai_definition_is_writable",
+        "configured_models_blue_standard_and_custom_transport",
+        "real_code_mode_host_execution_without_fallback",
+        "code_mode_exec_command",
+        "restarted_model_list_has_no_synthetic_marker",
+        "persisted_thread_resume",
+        "catalog_unchanged",
+        "real_red_catalog_metadata_preserved",
+        "upstream_api_key_program_gate_preserved",
+        "api_key_default_program_forwarding",
+        "provider_explicit_cyber_disabled_omits_program"
+      ],
+      "inference_requests": 29,
+      "database_copies": [
+        {
+          "database": "goals_1.sqlite",
+          "old_migrations": 2,
+          "new_migrations": 2,
+          "added_versions": [],
+          "integrity": "ok"
+        },
+        {
+          "database": "logs_2.sqlite",
+          "old_migrations": 2,
+          "new_migrations": 2,
+          "added_versions": [],
+          "integrity": "ok"
+        },
+        {
+          "database": "memories_1.sqlite",
+          "old_migrations": 2,
+          "new_migrations": 2,
+          "added_versions": [],
+          "integrity": "ok"
+        },
+        {
+          "database": "queue_1.sqlite",
+          "old_migrations": 2,
+          "new_migrations": 2,
+          "added_versions": [],
+          "integrity": "ok"
+        },
+        {
+          "database": "state_5.sqlite",
+          "old_migrations": 64,
+          "new_migrations": 64,
+          "added_versions": [],
+          "integrity": "ok"
+        },
+        {
+          "database": "thread_history_1.sqlite",
+          "old_migrations": 9,
+          "new_migrations": 10,
+          "added_versions": [
+            10
+          ],
+          "integrity": "ok"
+        }
+      ],
+      "validation_boundaries": {
+        "managed_policy": {
+          "disable_env": "CODEX_APP_SERVER_DISABLE_MANAGED_CONFIG",
+          "disable_env_effective_for_release": false,
+          "note": "该环境变量仅在 debug 构建生效；本次 release 验证仍受实际系统 managed policy 约束。"
+        },
+        "explicit_cyber_programs": {
+          "native_behavior": "0.177.3 原生实现先检查 provider 是否支持 Cyber 程序，再转发显式程序选择，由上游裁决模型支持与账号授权；不会仅按本地模型目录拒绝 Blue。",
+          "provider_capability": "未配置 capabilities.cyber_access_programs 时，小写 openai 默认支持；显式 false 会省略程序字段，其他 provider 默认不支持。API-key 会话另受 api_key_cyber_access_programs 功能门槛约束。",
+          "upstream_authorization_tested": false
+        }
+      },
+      "code_mode_host": {
+        "path": "${LINUX_USER_HOME}/codex-build-0.177.3/archive-validation/codex-0.177.3-openai-r1-linux-x86_64/bin/codex-code-mode-host",
+        "sha256": "3ce2ec422fe8b673d2ca02e5248c317429c8366bd85fa7f279c89a6d4612412a",
+        "fallback_disabled": true
+      }
+    }
+  },
+  "migration_validation": {
+    "windows": {
+      "sql_files": 82,
+      "databases": 7,
+      "applied_matched": 83,
+      "all_applied_matched": true
+    },
+    "linux": {
+      "sql_files": 82,
+      "databases": 6,
+      "applied_matched": 81,
+      "all_applied_matched": true
+    }
+  },
+  "protocol_package_review": {
+    "version": "0.177.3",
+    "official_commit": "58a34cdec07973026e933ce8ee6d436df11d22b9",
+    "previous_official_commit": "ccf9be8cc458bd6b8336fe84d68d8893f2691a5e",
+    "sql_files": 82,
+    "state_migration_files": 64,
+    "thread_history_migration_files": 10,
+    "new_sql_paths": [
+      "codex-rs/state/thread_history_migrations/0010_thread_turn_client_id.sql"
+    ],
+    "existing_sql_changed": false,
+    "app_server_protocol": "model/list 的 availableAccessPrograms 新增 daybreakAvailability，源码目录使用 snake_case，App Server 使用 camelCase。验证覆盖 available、enrollmentRequired、unavailableForModel，及新版 GPT-6.3 Astra。原生 provider 分类、会话恢复和历史分页调用继续验证。",
+    "exec_server_protocol": "stdio initialize、process/start、process/output 和 process/exited 保持原有调用形状。新版增加 fsMetadataBatch 能力及 fs/getMetadataBatch，process/terminate 增加默认关闭的 graceful 选项。普通进程执行探针同时核对新版能力声明。",
+    "code_mode_host": "新版默认使用独立代码宿主及 gRPC。隔离验证保留禁用进程内回退的设置，并核对包内程序的实际子进程与执行结果。",
+    "official_bundled_red_model": {
+      "slug": "gpt-daybreak-red-latest",
+      "visibility": "hide",
+      "available_access_programs": null
+    },
+    "official_packages": [
+      {
+        "platform": "windows",
+        "layout": {
+          "layoutVersion": 1,
+          "version": "0.177.3",
+          "target": "x86_64-pc-windows-msvc",
+          "variant": "codex",
+          "entrypoint": "bin/codex.exe",
+          "execServer": "bin/codex-exec-server.exe",
+          "resourcesDir": "codex-resources",
+          "pathDir": "codex-path"
+        },
+        "file_count": 46,
+        "required_files": [
+          "bin/codex-code-mode-host.exe",
+          "bin/codex-exec-server.exe",
+          "bin/codex.exe",
+          "codex-path/rg.exe",
+          "codex-resources/codex-command-runner.exe",
+          "codex-resources/codex-windows-sandbox-setup.exe",
+          "codex-resources/voice/bin/codex-voice-host.exe"
+        ],
+        "official_windows_sandbox_service_present": false
+      },
+      {
+        "platform": "linux",
+        "layout": {
+          "layoutVersion": 1,
+          "version": "0.177.3",
+          "target": "x86_64-unknown-linux-musl",
+          "variant": "codex",
+          "entrypoint": "bin/codex",
+          "execServer": "bin/codex-exec-server",
+          "resourcesDir": "codex-resources",
+          "pathDir": "codex-path"
+        },
+        "file_count": 44,
+        "required_files": [
+          "bin/codex",
+          "bin/codex-code-mode-host",
+          "bin/codex-exec-server",
+          "codex-path/rg",
+          "codex-resources/bwrap",
+          "codex-resources/voice/bin/codex-voice-host"
+        ],
+        "official_windows_sandbox_service_present": null
+      }
+    ],
+    "checked_at_utc": "2026-12-12T07:50:58.299485+00:00"
+  },
+  "windows_database_coexistence": {
+    "passed": true,
+    "new_version": "0.177.3",
+    "old_version": "0.171.0",
+    "checks": [
+      "new_engine_migrated_consistent_copies",
+      "old_engine_starts_and_creates_thread_after_new_migrations",
+      "old_engine_reads_thread_index_after_new_migrations",
+      "state_migration_checksums_match_current_crlf_manifest",
+      "thread_history_migration_checksums_match_current_crlf_manifest"
+    ],
+    "new_binary": "${WORKSPACE}\\outputs\\codex-0.177.3\\codex-0.177.3-openai-r1-windows-x86_64\\bin\\codex.exe",
+    "old_binary": "${CODEX_HOME}\\backups\\runtimes-before-0.177.3-20261212-153730\\standalone-package\\bin\\codex.exe",
+    "observed_new_version": "codex-cli 0.177.3",
+    "observed_old_version": "codex-cli 0.171.0",
+    "databases": [
+      {
+        "database": "goals_1.sqlite",
+        "migrations": 2,
+        "integrity": "ok"
+      },
+      {
+        "database": "logs_2.sqlite",
+        "migrations": 2,
+        "integrity": "ok"
+      },
+      {
+        "database": "memories_1.sqlite",
+        "migrations": 2,
+        "integrity": "ok"
+      },
+      {
+        "database": "memories_v2_1.sqlite",
+        "migrations": 2,
+        "integrity": "ok"
+      },
+      {
+        "database": "queue_1.sqlite",
+        "migrations": 2,
+        "integrity": "ok"
+      },
+      {
+        "database": "state_5.sqlite",
+        "migrations": 64,
+        "integrity": "ok"
+      },
+      {
+        "database": "thread_history_1.sqlite",
+        "migrations": 10,
+        "integrity": "ok"
+      }
+    ],
+    "state_migrations_in_manifest": 64,
+    "thread_history_migrations_in_manifest": 10,
+    "state_migration_checksums_match_manifest": true,
+    "thread_history_migration_checksums_match_manifest": true,
+    "actual_database_modified": false,
+    "real_inference_requests": 0
+  },
+  "windows_app_pending_renames": [
+    {
+      "from": "${CODEX_HOME}\\bin\\codex-code-mode-host.new.exe",
+      "to": "${CODEX_HOME}\\bin\\codex-code-mode-host.exe"
+    },
+    {
+      "from": "${CODEX_HOME}\\bin\\codex.new.exe",
+      "to": "${CODEX_HOME}\\bin\\codex.exe"
+    }
+  ],
+  "windows_app_root_validation": {
+    "passed": true,
+    "version": "codex-cli 0.177.3",
+    "layout": {
+      "layoutVersion": 1,
+      "version": "0.177.3",
+      "target": "x86_64-pc-windows-gnu",
+      "variant": "codex",
+      "entrypoint": "codex.exe",
+      "execServer": "bin/codex-exec-server.exe",
+      "resourcesDir": "codex-resources",
+      "pathDir": "codex-path"
+    },
+    "files_staged": 51,
+    "executable_sha256": {
+      "codex.exe": "b3d00b4cf6d74f2125fb38fd2224b8043a1da28fe39ae7f62770e3a5db1ff907",
+      "codex-exec-server.exe": "7b07a3e4b77f66dc94423b444970701916e19e83eaf4744d8583c5a3e9623a46",
+      "codex-code-mode-host.exe": "a3ce11dd2b2c6b3bbac393d0b048bbba63c346e425c291c7c0c16e92808ed247"
+    },
+    "checks": [
+      "--version",
+      "initialize",
+      "config/read",
+      "account/read",
+      "thread/start",
+      "database_backup_and_quick_check",
+      "exec_server_metadata_and_process_start"
+    ],
+    "database_input": "从升级前备份目录通过 SQLite 只读连接和 backup 制作的独立副本",
+    "database_copies": [
+      {
+        "database": "goals_1.sqlite",
+        "before_migrations": 2,
+        "after_migrations": 2,
+        "integrity": "ok"
+      },
+      {
+        "database": "logs_2.sqlite",
+        "before_migrations": 2,
+        "after_migrations": 2,
+        "integrity": "ok"
+      },
+      {
+        "database": "memories_1.sqlite",
+        "before_migrations": 2,
+        "after_migrations": 2,
+        "integrity": "ok"
+      },
+      {
+        "database": "memories_v2_1.sqlite",
+        "before_migrations": 2,
+        "after_migrations": 2,
+        "integrity": "ok"
+      },
+      {
+        "database": "queue_1.sqlite",
+        "before_migrations": 2,
+        "after_migrations": 2,
+        "integrity": "ok"
+      },
+      {
+        "database": "state_5.sqlite",
+        "before_migrations": 64,
+        "after_migrations": 64,
+        "integrity": "ok"
+      },
+      {
+        "database": "thread_history_1.sqlite",
+        "before_migrations": 9,
+        "after_migrations": 10,
+        "integrity": "ok"
+      }
+    ],
+    "exec_server": {
+      "version": "codex-exec-server 0.177.3",
+      "executor_version_matches": true,
+      "process_start": true,
+      "process_exit_code": 0,
+      "server_exit_code": 0,
+      "sha256": "7b07a3e4b77f66dc94423b444970701916e19e83eaf4744d8583c5a3e9623a46"
+    },
+    "app_server_exit_code": 0,
+    "real_inference_requests": 0,
+    "desktop_app_launched": false,
+    "checked_at_utc": "2026-12-12T08:37:21.251179+00:00"
+  },
+  "windows_default_tui": {
+    "started": true,
+    "status_has_session": true,
+    "version": "0.177.3",
+    "server": "Local background server",
+    "provider": "openai",
+    "model": "GPT-6.1-Sol",
+    "reasoning_effort": "max",
+    "exit_code": 0,
+    "real_inference_requests": 0,
+    "account_read_bootstrap_error": false,
+    "no_active_thread_notice": false,
+    "raw_log_private": true,
+    "command": "codex --dangerously-bypass-approvals-and-sandbox",
+    "terminal": "PowerShell PTY, TERM=dumb",
+    "commands_submitted": [
+      "/status",
+      "/quit"
+    ],
+    "existing_app_not_closed": true,
+    "reasoning_matches_existing_configuration": true,
+    "status_tabs_visited": [
+      "Overview",
+      "Configuration",
+      "Session"
+    ],
+    "provider_displayed_in_status": false,
+    "provider_evidence": "现有配置与成功启动。原生状态页的 provider 字段为可选项。",
+    "probe_terminal_warning_acknowledged": true
+  },
+  "windows_new_shells": {
+    "passed": true,
+    "new_shell_processes": [
+      {
+        "shell_version": "5.1.26100.10248",
+        "command": "${WINDOWS_USER_HOME}\\AppData\\Local\\Programs\\OpenAI\\Codex\\bin\\codex.exe",
+        "version": "codex-cli 0.177.3",
+        "sha256": "b3d00b4cf6d74f2125fb38fd2224b8043a1da28fe39ae7f62770e3a5db1ff907"
+      },
+      {
+        "shell_version": "7.7.0",
+        "command": "${WINDOWS_USER_HOME}\\AppData\\Local\\Programs\\OpenAI\\Codex\\bin\\codex.exe",
+        "version": "codex-cli 0.177.3",
+        "sha256": "b3d00b4cf6d74f2125fb38fd2224b8043a1da28fe39ae7f62770e3a5db1ff907"
+      }
+    ],
+    "user_path_modified": false,
+    "checked_at": "2026-12-12T17:14:19.156463+08:00"
+  },
+  "linux_deployed": true,
+  "linux_new_login_shell": {
+    "passed": true,
+    "new_ssh_login_shell": true,
+    "command": "${LINUX_USER_HOME}/.local/bin/codex",
+    "version": "codex-cli 0.177.3",
+    "resolved_target": "${LINUX_USER_HOME}/.codex/overrides/openai-custom-0.177.3-linux-x86_64-r1/bin/codex",
+    "sha256": "9e607570854f034c26368a65e44d2b9a7d1e29dbfba620c355ebdad00b02c520",
+    "checked_at": "2026-12-12T17:11:02.990181+08:00"
+  },
+  "standalone_and_daemon_verified": true,
+  "full_workspace_suite_run": false,
+  "completed_at": "2026-12-12T17:29:44.029161+08:00",
+  "exec_server_validation": {
+    "windows": {
+      "passed": true,
+      "version": "codex-exec-server 0.177.3",
+      "cli_version": "codex-cli 0.177.3",
+      "binary": "${WORKSPACE}\\outputs\\codex-0.177.3\\codex-0.177.3-openai-r1-windows-x86_64\\bin\\codex-exec-server.exe",
+      "sha256": "7b07a3e4b77f66dc94423b444970701916e19e83eaf4744d8583c5a3e9623a46",
+      "protocol_initialize": true,
+      "executor_version_matches": true,
+      "process_start": true,
+      "fs_metadata_batch_advertised": true,
+      "output_marker": "EXEC_SERVER_RELEASE_OK",
+      "process_exit_code": 0,
+      "server_exit_code": 0,
+      "user_services_modified": false,
+      "real_upstream_requests": 0,
+      "checked_at_utc": "2026-12-12T08:35:15.684493+00:00"
+    },
+    "linux": {
+      "passed": true,
+      "version": "codex-exec-server 0.177.3",
+      "cli_version": "codex-cli 0.177.3",
+      "binary": "${LINUX_USER_HOME}/codex-build-0.177.3/archive-validation/codex-0.177.3-openai-r1-linux-x86_64/bin/codex-exec-server",
+      "sha256": "09827ab76dfc924fd07500eb3881ae658c89e144ac25e72634a2334511980672",
+      "protocol_initialize": true,
+      "executor_version_matches": true,
+      "process_start": true,
+      "fs_metadata_batch_advertised": true,
+      "output_marker": "EXEC_SERVER_RELEASE_OK",
+      "process_exit_code": 0,
+      "server_exit_code": 0,
+      "user_services_modified": false,
+      "real_upstream_requests": 0,
+      "checked_at_utc": "2026-12-12T08:32:47.723482+00:00"
+    }
+  }
+}

@@ -1,0 +1,2 @@
+cd15d2d467a9c97d5c9b74541736488fb3f437083ecc897f39a2ffc09e1e644c  codex-0.177.3-openai-r1-windows-x86_64.zip
+5018ff74fe3e8180133dfa18ebcbbffe0b1e73c34a338b734774552892ba9951  codex-0.177.3-openai-r1-linux-x86_64.tar.gz

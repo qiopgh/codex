@@ -1,0 +1,320 @@
+[
+  {
+    "file": "README.zh-CN.md",
+    "original_sha256": "5c0df3fa2508cac685476ec411d05d5268a4c1e9e70a13bc5febd2078623daa2",
+    "public_sha256": "ee108e3cb10484a514735159d05ea3d669d7aa0c74ec34bfaef7d519cdbe070f",
+    "redacted": true
+  },
+  {
+    "file": "BUILD.zh-CN.md",
+    "original_sha256": "f1bc8d3c8fb9e04fde0f9340cc54d7aefc2e0eb4cdd56995dfe10d2f3ca66875",
+    "public_sha256": "6f709319c411c9897e0b82759ba6933969cdda360907511f7244927106819be8",
+    "redacted": true
+  },
+  {
+    "file": "WINDOWS-DEPLOYMENT.zh-CN.md",
+    "original_sha256": "7618b7acea5ea41b52283f56277c6b54ae5876a51f01936848e3f49032cf4b56",
+    "public_sha256": "f2a9f7577c8051f30d0c844aa34082f44988ff92a6731ce7bac14cb67f4f7817",
+    "redacted": true
+  },
+  {
+    "file": "LINUX-DEPLOYMENT.zh-CN.md",
+    "original_sha256": "a57c1332b0bbb64e22371a0ea25febbfbf7214f0e055559899a73326aa448968",
+    "public_sha256": "0f283b9c6cc50eb7b0b902d1da1de9a96a1f3a242096fdff34016aa540746d63",
+    "redacted": true
+  },
+  {
+    "file": "validation-summary.json",
+    "original_sha256": "b682d16c3ed46ed2cda4ea1fb01606b7c86c54279faf506b295278997e50e95e",
+    "public_sha256": "82453003c495e332883daf0174f5847c91d4891f7d45a0f1c5c148306e3b7bf0",
+    "redacted": true
+  },
+  {
+    "file": "historical-app-ssh-daybreak-ab.json",
+    "original_sha256": "98d3a4f75296760df406cd15a2da09d837a38c7e7efca244ee4aebe984c6fd5d",
+    "public_sha256": "98d3a4f75296760df406cd15a2da09d837a38c7e7efca244ee4aebe984c6fd5d",
+    "redacted": false
+  },
+  {
+    "file": "source-validation.json",
+    "original_sha256": "041408a4433e1a47ff48961b021ab8d822c9b08bc3d2a624ea118c0e0ef06023",
+    "public_sha256": "041408a4433e1a47ff48961b021ab8d822c9b08bc3d2a624ea118c0e0ef06023",
+    "redacted": false
+  },
+  {
+    "file": "source-preparation.json",
+    "original_sha256": "91fcb848c73bdb18a142235b3841581fb1346d4b36b24e74205561ace32d5c5a",
+    "public_sha256": "a95a8e6d1a4504df1ac3a4e5b2aa7c01e074f5ffc369f6541b8265fda8938156",
+    "redacted": true
+  },
+  {
+    "file": "SOURCE-PORT.zh-CN.md",
+    "original_sha256": "2f58d202012f345428bc6163467c6f23aab817fda4ebf7a5d16643ccf940a9c8",
+    "public_sha256": "c0cfb97f8185de979cb9acb27b86dffb858fd170023225078665653f2c1af373",
+    "redacted": true
+  },
+  {
+    "file": "protocol-package-review.json",
+    "original_sha256": "4b090a152a8bc3ad0daab79e27f784811a5f5cf29608cf701bd04f90ab353676",
+    "public_sha256": "4b090a152a8bc3ad0daab79e27f784811a5f5cf29608cf701bd04f90ab353676",
+    "redacted": false
+  },
+  {
+    "file": "prepare-status.json",
+    "original_sha256": "0e006f35b52b7850dfeef0eff7ab48651689636c0796cb5549b82cdc5062de16",
+    "public_sha256": "2535406bb7fe5cc242981712d7f745ba2f586cb9202f3196d8491aed04f77f29",
+    "redacted": true
+  },
+  {
+    "file": "selected-checks-status.json",
+    "original_sha256": "4337b8f4a4afb1e8c048dada1b1c4f6c78840efc17580fb753602b8f4da31506",
+    "public_sha256": "05b88f2456db51ea93d11fb3e323ab8dd521e7d9ce6881d4ae15e39290c6c746",
+    "redacted": true
+  },
+  {
+    "file": "linux-build-status.json",
+    "original_sha256": "8219ae913463e5698bc06ce5a2ef80e3e3b5a99037e8f8dda2667263b50cbbb2",
+    "public_sha256": "232ae8770a95011370f52a54ba8f64973baaae072d5e734197ab1221e8a80413",
+    "redacted": true
+  },
+  {
+    "file": "windows-build-status.json",
+    "original_sha256": "70159c333b01e7aabe27e47ce0f0fdf35c9c24af8c27cb1bea6233b7e6b5c1df",
+    "public_sha256": "c8c4ec6e4c16e928e1f45570c10724797bd3e50fc266f805e3cd54d7e2e54a52",
+    "redacted": true
+  },
+  {
+    "file": "package-validation-status.json",
+    "original_sha256": "3bb7c5bfbd26add60e4b378304d58e8e216fea719ba861ddc6e7bb69f2b898f8",
+    "public_sha256": "3bb7c5bfbd26add60e4b378304d58e8e216fea719ba861ddc6e7bb69f2b898f8",
+    "redacted": false
+  },
+  {
+    "file": "official-packages.json",
+    "original_sha256": "19003d89cb48a822c26038ad0f4940584b128946a25af2f64a4115c20e4ff81f",
+    "public_sha256": "19003d89cb48a822c26038ad0f4940584b128946a25af2f64a4115c20e4ff81f",
+    "redacted": false
+  },
+  {
+    "file": "official-release.json",
+    "original_sha256": "3c5103f72ef584230a9a7691e3b5d9e29ec29af8ded30db3c9cac181dee3ccde",
+    "public_sha256": "3c5103f72ef584230a9a7691e3b5d9e29ec29af8ded30db3c9cac181dee3ccde",
+    "redacted": false
+  },
+  {
+    "file": "official-tag.json",
+    "original_sha256": "1dcac673e35fa7f25b7ebbca96971ae2f8edcb2ade449a5a4f222f7636b89c58",
+    "public_sha256": "1dcac673e35fa7f25b7ebbca96971ae2f8edcb2ade449a5a4f222f7636b89c58",
+    "redacted": false
+  },
+  {
+    "file": "official-tag-object.json",
+    "original_sha256": "6517427bd79999b035ee2b02e4f0b1e628afd14e4dd63286c9634d8da44b705b",
+    "public_sha256": "6517427bd79999b035ee2b02e4f0b1e628afd14e4dd63286c9634d8da44b705b",
+    "redacted": false
+  },
+  {
+    "file": "official-version-verification.json",
+    "original_sha256": "50edfb9743253009f7d3a4d80d5d828e05db1aea7d162af17ac571cdce0e4f2b",
+    "public_sha256": "3bd48baf878d7c3907890245b95dda5ab897f11b766b93402dc192e83b027876",
+    "redacted": true
+  },
+  {
+    "file": "official-latest-recheck.json",
+    "original_sha256": "773f834dc6a67cdd09143ebdbcc5f4ecc45cba1b9096afc345ac40a68488a4f6",
+    "public_sha256": "773f834dc6a67cdd09143ebdbcc5f4ecc45cba1b9096afc345ac40a68488a4f6",
+    "redacted": false
+  },
+  {
+    "file": "official-source-changelog.md",
+    "original_sha256": "c8458f99de91a4b4b9682ecb72c396f0d08c03c51a657759e1239c3a14c697d5",
+    "public_sha256": "c8458f99de91a4b4b9682ecb72c396f0d08c03c51a657759e1239c3a14c697d5",
+    "redacted": false
+  },
+  {
+    "file": "official-rust-toolchain.toml",
+    "original_sha256": "913d7e9d7adcd7abfeb0c4554c39a5a57c3cf84a694bc6a6aeae038a1f6ae33b",
+    "public_sha256": "913d7e9d7adcd7abfeb0c4554c39a5a57c3cf84a694bc6a6aeae038a1f6ae33b",
+    "redacted": false
+  },
+  {
+    "file": "codex-0.177.3-openai-r1.patch",
+    "original_sha256": "fee7f957ec0ef96812c820a6ead9dafd51ccdc2aecb42a49ea9abdf2979b1e35",
+    "public_sha256": "fee7f957ec0ef96812c820a6ead9dafd51ccdc2aecb42a49ea9abdf2979b1e35",
+    "redacted": false
+  },
+  {
+    "file": "windows-migrations-sha384.json",
+    "original_sha256": "8c45e01dbe60cca94227bfaa30c65070b0615b2b4cad361091048e06318d753b",
+    "public_sha256": "8c45e01dbe60cca94227bfaa30c65070b0615b2b4cad361091048e06318d753b",
+    "redacted": false
+  },
+  {
+    "file": "windows-migration-match.json",
+    "original_sha256": "cd9993dd3ef8d5ca4f96a66c92afb5b2b21ba95e4095cb4848ff47d266db1c54",
+    "public_sha256": "cd9993dd3ef8d5ca4f96a66c92afb5b2b21ba95e4095cb4848ff47d266db1c54",
+    "redacted": false
+  },
+  {
+    "file": "linux-migration-match.json",
+    "original_sha256": "d74ffe9ead4d216471e19ad661b8914c902f2a19682d3c125cb2ad93b00bdb71",
+    "public_sha256": "d74ffe9ead4d216471e19ad661b8914c902f2a19682d3c125cb2ad93b00bdb71",
+    "redacted": false
+  },
+  {
+    "file": "windows-db-migrations.json",
+    "original_sha256": "86039df1bae051b08595abd8eea2c73ca2110cb579ddc10f00ba2ce8de73e57f",
+    "public_sha256": "86039df1bae051b08595abd8eea2c73ca2110cb579ddc10f00ba2ce8de73e57f",
+    "redacted": false
+  },
+  {
+    "file": "linux-db-migrations.json",
+    "original_sha256": "0c3dda5763ff52e64a861a5a15965006a479be7a25c7172ab8999e9e04823d60",
+    "public_sha256": "0c3dda5763ff52e64a861a5a15965006a479be7a25c7172ab8999e9e04823d60",
+    "redacted": false
+  },
+  {
+    "file": "binary-inspection.txt",
+    "original_sha256": "9ec084c03528160539a883e5e87f8fb31b754d8be67e5dfc43f258701dfd6176",
+    "public_sha256": "383994708b4aeb0223a15d3203a8df33ed4ab13f54c272738430b904362e71cd",
+    "redacted": true
+  },
+  {
+    "file": "windows-validation.json",
+    "original_sha256": "d41e90edcfcf7e0adc7ee5a4cfcc33c2cf33d008b89b0aa33925a48ad26dd50a",
+    "public_sha256": "20f9515d79e78296271ce46ede4b9ea33acb8a13297ee3755ae707e33c325c89",
+    "redacted": true
+  },
+  {
+    "file": "windows-websocket-validation.json",
+    "original_sha256": "a36e59c149e1a3b5e0d54a183f00435a0eb549b4c7ee51e637bd3377de221026",
+    "public_sha256": "e5c3a828c151ecb16439a92f5a195e14f0d13070b3c17464e64e835a87bef062",
+    "redacted": true
+  },
+  {
+    "file": "linux-validation.json",
+    "original_sha256": "4d57a30672bbd7f47a35cd81ab855c8b808eb0fec330b63d6fd79cb537593d77",
+    "public_sha256": "79ec892ed06e02b5bc434d50ae79f7ff4b85efe22957dc1fc5f6b12b6002c974",
+    "redacted": true
+  },
+  {
+    "file": "linux-websocket-validation.json",
+    "original_sha256": "2d306ddbd18d397b7ccf219608f900f4a7a5118760ada87a598466ba85a09d21",
+    "public_sha256": "649c31ae1cec5d1029a7d0d783a1f26d98d6506d3c1f047c7e5ff0d90e5b61f4",
+    "redacted": true
+  },
+  {
+    "file": "windows-db-coexistence.json",
+    "original_sha256": "fab8fc74a7d982b27e098d47c47cedcefd7ff2137566d8b384513b6648680ef4",
+    "public_sha256": "f8c0b52926d636639bd84da7abdf45d7df6a0c3d9e733a86f3d8724d046baace",
+    "redacted": true
+  },
+  {
+    "file": "windows-app-root-validation.json",
+    "original_sha256": "8997839eba2d0e51bea1b5b93c91a3fcde7798a10f7cbb10dbf75b0f96f3b834",
+    "public_sha256": "8997839eba2d0e51bea1b5b93c91a3fcde7798a10f7cbb10dbf75b0f96f3b834",
+    "redacted": false
+  },
+  {
+    "file": "windows-deployment.json",
+    "original_sha256": "528bd4a1ee792ded7bc9aac82c327c3c7c60b568563c47ce4e27102f4d4ed122",
+    "public_sha256": "2b9dd32843dd04e89bda2c212f88f144c2111288f0d80311445acdde71a58b63",
+    "redacted": true
+  },
+  {
+    "file": "standalone-deployment.json",
+    "original_sha256": "9d3b8280bd84f82ac956694add3d9dc5ab6bb41f0516fdac9e52fe10a30d1ce2",
+    "public_sha256": "597132886b8531055770e8b68185996e8f99d3500efb714cf872d32bb7bb7774",
+    "redacted": true
+  },
+  {
+    "file": "windows-runtimes.json",
+    "original_sha256": "0404c5038dbd95a32c2650ab7557f925ff28b0e95eaa5674b32a45335853c47c",
+    "public_sha256": "e17580ed18a6e2d035ac3202242be8e9f9ee7f86a4c985858b894c735fd878fe",
+    "redacted": true
+  },
+  {
+    "file": "windows-new-shells.json",
+    "original_sha256": "4e610bf4253a41e7977e051aedaa0185a6e4fe2bda7832169f39754eef52479c",
+    "public_sha256": "df28498a700209e8ffa3f65b02fcf78f32bd899d2eb1cc1a5f91dafd0803c59d",
+    "redacted": true
+  },
+  {
+    "file": "standalone-native-update.json",
+    "original_sha256": "c8e32fcfde0b12407c3272bcc4d97b8d9dc277fc77cb67aec08fd796b6c2d277",
+    "public_sha256": "39b3b5307f8a19c209fb42c99f1ca6cc393b119219c76d8a8a99818e745cc3b4",
+    "redacted": true
+  },
+  {
+    "file": "windows-exec-server-validation.json",
+    "original_sha256": "2144c0002c68473b8ac9fc70506e3dfa4b9fc075bca8df67434f47e3eb8ecb77",
+    "public_sha256": "6744d6490c7ddb04087932d365761e81871d5d0b1e347bf2ad5db45acaf80c55",
+    "redacted": true
+  },
+  {
+    "file": "linux-exec-server-validation.json",
+    "original_sha256": "f1a81b2a6034e82337a782d75d57cef22e8bbb7a9b6faa06a5a2ea866eb15c09",
+    "public_sha256": "2dfa8f23ada0c14d7925140f0e800478c639bf34bacba0160f4442c04c9d532f",
+    "redacted": true
+  },
+  {
+    "file": "linux-deployment.json",
+    "original_sha256": "7e0ade253aa4e474a43bc8c4ab4cd498de2d5ed91c9f83475a1325e34abbf99c",
+    "public_sha256": "f56aa638e3aea5dbbff8fe426dba5f12db6e2636aafe6b3b3709eebbba5f8832",
+    "redacted": true
+  },
+  {
+    "file": "linux-login-shell-verification.json",
+    "original_sha256": "59ccf13913480a7766efe7e9d9d424c38f8a12e137f2ef61484b359cbf555bb1",
+    "public_sha256": "166e52e8bd5d1ee8bb7dff61513115f1bcabf00ae1d4bacfda2eb766cb9a6300",
+    "redacted": true
+  },
+  {
+    "file": "SHA256SUMS.txt",
+    "original_sha256": "78edfe02e89ff5aa8115b588b75542959dd93a7ec752ea0e0827d6256113c85f",
+    "public_sha256": "78edfe02e89ff5aa8115b588b75542959dd93a7ec752ea0e0827d6256113c85f",
+    "redacted": false
+  },
+  {
+    "file": "windows-database-backups.json",
+    "original_sha256": "5230f3e0a37f86aac0e93c81ca3101ee1ffab4fa6ef1435501e9bb010aa71a3b",
+    "public_sha256": "5230f3e0a37f86aac0e93c81ca3101ee1ffab4fa6ef1435501e9bb010aa71a3b",
+    "redacted": false
+  },
+  {
+    "file": "linux-database-backups.json",
+    "original_sha256": "15bfa50b693d16d40f90268903ab168785e1ea560912463c2d9d27c8093c3fcb",
+    "public_sha256": "15bfa50b693d16d40f90268903ab168785e1ea560912463c2d9d27c8093c3fcb",
+    "redacted": false
+  },
+  {
+    "file": "predeployment-validation.json",
+    "original_sha256": "161476e4cca00722b85bf2e41862f7998ca6c7b3165f42849678e01bad74ce58",
+    "public_sha256": "161476e4cca00722b85bf2e41862f7998ca6c7b3165f42849678e01bad74ce58",
+    "redacted": false
+  },
+  {
+    "file": "validation-requirements.txt",
+    "original_sha256": "da56c02977e00d88d897af40d227d773822aa7134d30e1d40c68e1518d666026",
+    "public_sha256": "da56c02977e00d88d897af40d227d773822aa7134d30e1d40c68e1518d666026",
+    "redacted": false
+  },
+  {
+    "file": "release-test-home.patch",
+    "original_sha256": "0867ff0960dcf9c9be9d030ac93847c0011c5e3c2dc28ad669af490d3f6110fc",
+    "public_sha256": "0867ff0960dcf9c9be9d030ac93847c0011c5e3c2dc28ad669af490d3f6110fc",
+    "redacted": false
+  },
+  {
+    "file": "windows-custom-build.json",
+    "original_sha256": "e7ff80c8e1984c816c3afab778dbfbef39e2caa10560b57f9dd39f58ddfcf5ac",
+    "public_sha256": "e7ff80c8e1984c816c3afab778dbfbef39e2caa10560b57f9dd39f58ddfcf5ac",
+    "redacted": false
+  },
+  {
+    "file": "linux-custom-build.json",
+    "original_sha256": "16eae9a273279e655a6e7cf37a0a95737703350d58ee4a51b8f9efbaf6c1767f",
+    "public_sha256": "16eae9a273279e655a6e7cf37a0a95737703350d58ee4a51b8f9efbaf6c1767f",
+    "redacted": false
+  }
+]

@@ -1,0 +1,19 @@
+{
+  "kind": "linux",
+  "status": "passed",
+  "pid": 203648,
+  "source": "${LINUX_USER_HOME}/codex-source-0.177.3-linux",
+  "command": [
+    "cargo",
+    "build",
+    "--release",
+    "--locked",
+    "-p",
+    "codex-cli",
+    "--bin",
+    "codex"
+  ],
+  "started_at_utc": "2026-12-12T07:58:02.902786+00:00",
+  "exit_code": 0,
+  "completed_at_utc": "2026-12-12T08:28:49.664784+00:00"
+}

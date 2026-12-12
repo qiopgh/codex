@@ -1,0 +1,78 @@
+{
+  "version": "0.177.3",
+  "revision": "openai-r1",
+  "previous_custom_commit": "7bfba0d0a8006509e02449df15a5c6130b2a97d0",
+  "previous_official_commit": "ccf9be8cc458bd6b8336fe84d68d8893f2691a5e",
+  "base_commit": "58a34cdec07973026e933ce8ee6d436df11d22b9",
+  "sources": [
+    "${LINUX_USER_HOME}/codex-source-0.177.3-linux",
+    "${LINUX_USER_HOME}/codex-source-0.177.3-windows"
+  ],
+  "files": [
+    {
+      "path": "codex-rs/config/src/config_toml.rs",
+      "upstream_changed": true,
+      "three_way_merge": "clean",
+      "semantic_adaptations": [],
+      "sha256": "f75a9dbd45549dd2dd47c0737d46df14641e8a13fd623595a4f42a5452f4e729"
+    },
+    {
+      "path": "codex-rs/config/src/model_provider_requirements_tests.rs",
+      "upstream_changed": false,
+      "three_way_merge": "clean",
+      "semantic_adaptations": [],
+      "sha256": "407c4ba823352d50ab067a819e532cca48645ae864d2dc4c661cf691eda32bb5"
+    },
+    {
+      "path": "codex-rs/app-server/src/config_manager_service_tests.rs",
+      "upstream_changed": true,
+      "three_way_merge": "clean",
+      "semantic_adaptations": [],
+      "sha256": "f29e20997b1fdd6bc979e9e82dde1c5537043c170d3decea93676f2bdb735685"
+    },
+    {
+      "path": "codex-rs/model-provider-info/src/lib.rs",
+      "upstream_changed": true,
+      "three_way_merge": "clean",
+      "semantic_adaptations": [],
+      "sha256": "6b6b84012701822e20cee891eaa352ccdd421e844182c35baf1f91481ff020ff"
+    },
+    {
+      "path": "codex-rs/model-provider-info/src/model_provider_info_tests.rs",
+      "upstream_changed": true,
+      "three_way_merge": "clean",
+      "semantic_adaptations": [
+        "沿用完整定义回归，加入 usage_url 并调用原生校验，验证新增字段可保留。"
+      ],
+      "sha256": "b6ac701cdad8e5bf0053cf54714af2d98bd5210a25d26df632d4d2574ff83324"
+    },
+    {
+      "path": "codex-rs/cloud-config/src/service_tests.rs",
+      "upstream_changed": true,
+      "three_way_merge": "clean",
+      "semantic_adaptations": [],
+      "sha256": "dc2e88fe3cefee7c00415ba03a059dda34b493a988cd9e0bee7ad38287e9ac2c"
+    },
+    {
+      "path": "codex-rs/core/tests/suite/builtin_model_catalog.rs",
+      "upstream_changed": false,
+      "three_way_merge": "clean",
+      "semantic_adaptations": [],
+      "sha256": "925a3b78428ec384038866ccf9313c8ca3f0508aacb0907b6dbdc70783830383"
+    }
+  ],
+  "manual_conflicts_resolved": 0,
+  "native_cyber_capability_and_oauth_boundaries_preserved": true,
+  "gcp_validation_and_merge_preserved": true,
+  "internal_metadata_not_configurable": true,
+  "daybreak_compat_removed_in_previous_revision": true,
+  "only_provider_customization_ported": true,
+  "new_usage_url_validation_preserved": true,
+  "builtin_auth_name_classification_preserved": true,
+  "upstream_provider_changes": [
+    "usage_url 字段及原生端点和认证限制",
+    "uses_builtin_auth 名称分类",
+    "Azure 名称识别",
+    "Bedrock GPT-6.3 Astra 常量"
+  ]
+}

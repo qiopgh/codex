@@ -1,0 +1,307 @@
+{
+  "official_package": {
+    "platform": "windows",
+    "name": "codex-package-x86_64-pc-windows-msvc.tar.gz",
+    "url": "https://github.com/openai/codex/releases/download/rust-v0.177.3/codex-package-x86_64-pc-windows-msvc.tar.gz",
+    "sha256": "e3998128143b607e284d83064d700ed927c6993615d0124207054b93928a64db",
+    "size": 201740225
+  },
+  "version": "0.177.3",
+  "patch": "openai-r1",
+  "source_commit": "58a34cdec07973026e933ce8ee6d436df11d22b9",
+  "official_source_commit": "58a34cdec07973026e933ce8ee6d436df11d22b9",
+  "source_patch_sha256": "fee7f957ec0ef96812c820a6ead9dafd51ccdc2aecb42a49ea9abdf2979b1e35",
+  "customizations": [
+    "小写 openai 接受完整自定义 provider 定义"
+  ],
+  "daybreak_uses_official_implementation": true,
+  "main_target": "x86_64-pc-windows-gnu",
+  "official_helpers_target": "x86_64-pc-windows-msvc",
+  "rust": "1.99.1",
+  "runtime_dlls": [],
+  "notes": "主程序及列出的沙箱程序为定制构建，其余资源保持同版官方原始字节。",
+  "files": [
+    {
+      "path": "bin/codex-code-mode-host.exe",
+      "size": 67983664,
+      "sha256": "a3ce11dd2b2c6b3bbac393d0b048bbba63c346e425c291c7c0c16e92808ed247",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "bin/codex-exec-server.exe",
+      "size": 86963504,
+      "sha256": "7b07a3e4b77f66dc94423b444970701916e19e83eaf4744d8583c5a3e9623a46",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "bin/codex.exe",
+      "size": 623743560,
+      "sha256": "b3d00b4cf6d74f2125fb38fd2224b8043a1da28fe39ae7f62770e3a5db1ff907",
+      "origin": "本机编译"
+    },
+    {
+      "path": "codex-package.json",
+      "size": 250,
+      "sha256": "c8e5193ec55a155b6ff1603e5b3e9f429f3104ae6acf30a14072447c835523a7",
+      "origin": "按定制主程序架构更新的包布局元数据"
+    },
+    {
+      "path": "codex-path/rg.exe",
+      "size": 4074496,
+      "sha256": "a140ac0ec5346e6aa59e13bdb09f001237632bafcede54c13b885e08efcecf64",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/codex-command-runner.exe",
+      "size": 64346832,
+      "sha256": "47d1fbb52131fc65095234a8a30d9b647a0fc1e44cc7a570360f8eb93988becc",
+      "origin": "本机编译"
+    },
+    {
+      "path": "codex-resources/codex-windows-sandbox-service.exe",
+      "size": 383145911,
+      "sha256": "73ef016a38520ee91616c266db0a862f12e9e97c27afe9f20f3df715617a85b7",
+      "origin": "本机编译"
+    },
+    {
+      "path": "codex-resources/codex-windows-sandbox-setup.exe",
+      "size": 63560644,
+      "sha256": "9f43fdda9e2e1c6ea477919f907db1223c101bcf64f675db8c191bad94cf4903",
+      "origin": "本机编译"
+    },
+    {
+      "path": "codex-resources/voice/NOTICE.md",
+      "size": 2439,
+      "sha256": "473fcf8ccb68ce726111d016d133f0555adba730d057591512f3f71fb46aeb6e",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/bin/codex-voice-host.exe",
+      "size": 9248048,
+      "sha256": "cba086b36320ec9b661bdf53bf0fd8f58f182faf1c5990a18bb0cd66a6bd2196",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/bin/gio-2.0-0.dll",
+      "size": 1695536,
+      "sha256": "e22ab69ee8e2951d1f743dd2c3774eceb70b651c334ef5dfaf611e6690fe1bde",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/bin/glib-2.0-0.dll",
+      "size": 1390896,
+      "sha256": "b7b3b62a45a0c3fb629ce6ae6b128b8a19c7dad8668cc03e12a2200905660df7",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/bin/gmodule-2.0-0.dll",
+      "size": 34608,
+      "sha256": "2f9f8bbdd9db88787f94c93c1c62d260322b9e5280ed72ffc11e0abb898b29ec",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/bin/gobject-2.0-0.dll",
+      "size": 348464,
+      "sha256": "f36a08c0f94914bd6d404609919f1c3bb298e66f84d691d90c3be6030f9fd746",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/bin/gstapp-1.0-0.dll",
+      "size": 100144,
+      "sha256": "183ebae50ee923b1a4a5de15d3f78652d7572962ab2394e251cc5fb4b8d702bb",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/bin/gstapp.dll",
+      "size": 25392,
+      "sha256": "c543248b1a670440e8930f300f2677c34e1af62df1c242cc5e2346b5add6f838",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/bin/gstaudio-1.0-0.dll",
+      "size": 512304,
+      "sha256": "9a004a32927e94ff86bce3800c71e2b096fa63ec5869bc45d44e556acfc0184c",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/bin/gstaudioconvert.dll",
+      "size": 48432,
+      "sha256": "eb13438a87c5e8fe7f97c224a6c22a24b3b8cc09c83cd76c4754465001e30d37",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/bin/gstaudioresample.dll",
+      "size": 45360,
+      "sha256": "575ed34061b9e531c41f7b0c14b32bf696e720c0417b635ea5a9f5af8764d59e",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/bin/gstbase-1.0-0.dll",
+      "size": 484144,
+      "sha256": "4a6e4037e6ac5bd6aaacf564614a0bcc5bd46b765d9386e925e2b344f9b070a6",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/bin/gstcoreelements.dll",
+      "size": 409904,
+      "sha256": "0ab1ed627d0db3e564feb9e89b92a90e578ca3f9550439bb00922b8911bbb8df",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/bin/gstnet-1.0-0.dll",
+      "size": 116528,
+      "sha256": "01c6d57a33448ff805a7abea72e1bcf9c745f6fe20625f63401716ef67cd5dc0",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/bin/gstopus.dll",
+      "size": 69424,
+      "sha256": "e1db801060b0957c2f8f6a33e5c00d776f04d546674fec51adde28a733e777b3",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/bin/gstpbutils-1.0-0.dll",
+      "size": 262448,
+      "sha256": "a8336329764b207e7b577327b040d1f8c2703b62917764906f3d80080567a0e7",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/bin/gstreamer-1.0-0.dll",
+      "size": 1257264,
+      "sha256": "c4427cfdf538d85890a7c788cfb3b250c2e851480282348925831aea89d2490b",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/bin/gstrtp-1.0-0.dll",
+      "size": 167216,
+      "sha256": "6a9e6ece616dff83fb1a0a4f045d653ebfd7d2ec9b36558f4dfcb02b05c32c3c",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/bin/gstrtp.dll",
+      "size": 607536,
+      "sha256": "abd5dc439d136a0785f67ec4eec2ea7ed4725332930b63ebd0d5d91fc59c0888",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/bin/gstrtpmanager.dll",
+      "size": 501040,
+      "sha256": "c60727a49b8ca4cc39e69b55ec9658cc581e3765c5e36529a706ea421695dc0c",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/bin/gsttag-1.0-0.dll",
+      "size": 254256,
+      "sha256": "db787782eb22633704097ac23783d7d6ec1c7c362c81bcff0ffc6f76ef54779c",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/bin/gstvideo-1.0-0.dll",
+      "size": 769840,
+      "sha256": "a713c4dbd5e4e474cae9cdae737400c9e192f0a606576a16e72014ac6e744e66",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/bin/intl-8.dll",
+      "size": 25392,
+      "sha256": "b419bb7eab5dd7617c7efd40396f18cf2e66fa067b82d46e76bf47dc08f0878b",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/bin/libffi-8.dll",
+      "size": 43312,
+      "sha256": "18b45b8d94c0ce9c5d2adb2e35340343800360248b1543512fa93f3325891b85",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/bin/opus.dll",
+      "size": 440112,
+      "sha256": "ecd342026aa1315d441e2846aa6450570bb6974fcc5ded363b4463048177db76",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/bin/pcre2-8.dll",
+      "size": 397616,
+      "sha256": "4bafabc6594b535ff6c906881ce2262b31354082808c6b119a22b7c478ded299",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/bin/vcruntime140.dll",
+      "size": 123472,
+      "sha256": "184146852727a9db4eea06178716bec3cdbb1015c911f6b0f915b184ad7775b2",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/bin/z.dll",
+      "size": 105264,
+      "sha256": "342584b9d1b439673c50b7343b80b065814c1ba6a6d23bfb05bc33427380c2cc",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/licenses/LGPL-2.1.txt",
+      "size": 26934,
+      "sha256": "c7ce1276717604c29c5469179a2f368eac42846557be671bb52f4e16e884b2ad",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/licenses/Opus.txt",
+      "size": 1989,
+      "sha256": "cbd8bd07329a234413710c02b19d22c0cf78fc451882593e817130779b5455e3",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/licenses/PCRE2.md",
+      "size": 4115,
+      "sha256": "4195c519dcfe4a4ffedc4b8ccc5d49e4dd02efd5ece6b69a4fba5d20080902a9",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/licenses/libffi.txt",
+      "size": 1153,
+      "sha256": "e2a9b884b1c5d718efd6121457a1fbe7ece431352ca75c901260cef2e7d040e5",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/licenses/proxy-libintl.txt",
+      "size": 25774,
+      "sha256": "aa092600e3f475f0a55821fb9c529583d8e23e41bf0461254f02fcf94d3a32c2",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/licenses/sljit.txt",
+      "size": 1469,
+      "sha256": "37c7a090fc61388430d63fc97bf8a22ffce92d3ca2249aac572cfaf411d3070f",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/licenses/zlib.txt",
+      "size": 1024,
+      "sha256": "439c75ab12b340c5362b9d4b08ff05ec3a4d0eb7667a6fff49a9b16d8795c78e",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/manifest.json",
+      "size": 4773,
+      "sha256": "0967b3a418daf547b3f32b84fd54be715c1cdefc66a173fb51f3b6f48a522da7",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/runtime.json",
+      "size": 16894,
+      "sha256": "55ac8d74b8cddd8c88836ce31f87e0c8c1d44d3720d13cd3e2928c0dcc72fa58",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/sources.json",
+      "size": 4911,
+      "sha256": "5613f37012effc3e28cdad52a7c88b9098aaaf7aae43f3cb7199f55ffbb15908",
+      "origin": "同版官方配套包"
+    },
+    {
+      "path": "codex-resources/voice/windows-crt.json",
+      "size": 1385,
+      "sha256": "d16939bc85da395ded5411724fed84ffd36810b78d47c756cf094b0956bc3892",
+      "origin": "同版官方配套包"
+    }
+  ]
+}

@@ -1,0 +1,192 @@
+cargo run -p codex-config-schema --bin codex-write-config-schema
+    Updating git repository `https://github.com/openai-oss-forks/crossterm`
+    Updating git repository `https://github.com/openai-oss-forks/tokio-tungstenite`
+    Updating git repository `https://github.com/openai-oss-forks/tungstenite-rs`
+    Updating crates.io index
+    Updating crates.io index
+    Updating git repository `https://github.com/microsoft/mxc`
+ Downloading crates ...
+  Downloaded cookie v0.18.3
+  Downloaded form_urlencoded v1.2.3
+  Downloaded new_debug_unreachable v1.0.6
+  Downloaded phf_shared v0.14.0
+  Downloaded precomputed-hash v0.1.1
+  Downloaded serde_json v1.0.157
+  Downloaded string_cache v0.11.0
+  Downloaded url v2.5.9
+  Downloaded zeroize v1.9.2
+  Downloaded zstd-sys v2.2.0+zstd.1.6.0
+   Compiling serde v1.0.228
+   Compiling regex-automata v0.4.13
+   Compiling serde_json v1.0.157
+   Compiling getrandom v0.4.2
+   Compiling zeroize v1.9.2
+   Compiling form_urlencoded v1.2.3
+   Compiling ring v0.17.14
+   Compiling either v1.15.0
+   Compiling zstd-sys v2.2.0+zstd.1.6.0
+   Compiling cookie v0.18.3
+   Compiling rustls-pki-types v1.14.0
+   Compiling aws-lc-rs v1.18.1
+   Compiling itertools v0.14.0
+   Compiling rustls-native-certs v0.8.3
+   Compiling webpki-roots v1.0.10
+   Compiling blake3 v1.8.2
+   Compiling siphasher v1.0.3
+   Compiling phf_shared v0.14.0
+   Compiling tempfile v3.27.0
+   Compiling num-bigint v0.4.6
+   Compiling precomputed-hash v0.1.1
+   Compiling bytemuck v1.25.0
+   Compiling smallvec v1.15.1
+   Compiling bstr v1.12.1
+   Compiling parking_lot_core v0.9.12
+   Compiling icu_normalizer v2.2.0
+   Compiling parking_lot v0.12.5
+   Compiling tokio v1.52.3
+   Compiling gix-error v0.5.0
+   Compiling prodash v31.0.1
+   Compiling gix-validate v0.13.0
+   Compiling gix-utils v0.5.0
+   Compiling gix-path v0.14.0
+   Compiling schemars v0.8.22
+   Compiling gix-hash v0.28.0
+   Compiling regex v1.12.3
+   Compiling gix-date v0.18.0
+   Compiling idna_adapter v1.2.1
+   Compiling nibble_vec v0.1.0
+   Compiling gix-hashtable v0.18.0
+   Compiling ts-rs v11.1.0
+   Compiling idna v1.1.0
+   Compiling radix_trie v0.3.0
+   Compiling gix-actor v0.44.0
+   Compiling url v2.5.9
+   Compiling gix-object v0.66.0
+   Compiling gix-fs v0.24.0
+   Compiling matchers v0.2.0
+   Compiling chrono v0.4.43
+   Compiling tracing-subscriber v0.3.22
+   Compiling publicsuffix v2.3.0
+   Compiling codex-utils-absolute-path v0.177.3 (${LINUX_USER_HOME}/codex-source-0.177.3-linux/codex-rs/utils/absolute-path)
+   Compiling cookie_store v0.22.1
+   Compiling gix-tempfile v26.0.0
+   Compiling gix-url v0.40.0
+   Compiling gix-chunk v0.10.0
+   Compiling serde_urlencoded v0.7.1
+   Compiling codex-utils-path-uri v0.177.3 (${LINUX_USER_HOME}/codex-source-0.177.3-linux/codex-rs/utils/path-uri)
+   Compiling gix-lock v26.0.0
+   Compiling new_debug_unreachable v1.0.6
+   Compiling moka v0.12.13
+   Compiling string_cache v0.11.0
+   Compiling codex-network-policy-types v0.177.3 (${LINUX_USER_HOME}/codex-source-0.177.3-linux/codex-rs/network-policy-types)
+   Compiling gix-quote v0.10.0
+   Compiling tracing-opentelemetry v0.32.1
+   Compiling globset v0.4.18
+   Compiling fixed_decimal v0.7.2
+   Compiling rustls v0.23.46
+   Compiling image v0.25.9
+   Compiling multimap v0.10.1
+   Compiling bytes-utils v0.1.4
+   Compiling nix v0.28.0
+   Compiling codex-utils-string v0.177.3 (${LINUX_USER_HOME}/codex-source-0.177.3-linux/codex-rs/utils/string)
+   Compiling codex-execpolicy-rules v0.177.3 (${LINUX_USER_HOME}/codex-source-0.177.3-linux/codex-rs/execpolicy-rules)
+   Compiling icu_decimal v2.2.0
+   Compiling aws-smithy-types v1.4.7
+   Compiling codex-utils-model-facing-id v0.177.3 (${LINUX_USER_HOME}/codex-source-0.177.3-linux/codex-rs/utils/model-facing-id)
+   Compiling codex-extension-items v0.177.3 (${LINUX_USER_HOME}/codex-source-0.177.3-linux/codex-rs/ext/items)
+   Compiling codex-utils-cached-str v0.177.3 (${LINUX_USER_HOME}/codex-source-0.177.3-linux/codex-rs/utils/cached-str)
+   Compiling gix-ref v0.69.0
+   Compiling gix-commitgraph v0.41.0
+   Compiling codex-utils-redacted-string v0.177.3 (${LINUX_USER_HOME}/codex-source-0.177.3-linux/codex-rs/utils/redacted-string)
+   Compiling quick-xml v0.41.0
+   Compiling tokio-util v0.7.18
+   Compiling rustls-webpki v0.103.16
+   Compiling rama-utils v0.3.0-alpha.4
+   Compiling tokio-graceful v0.2.2
+   Compiling tokio-native-tls v0.3.1
+   Compiling h2 v0.4.19
+   Compiling tower v0.5.3
+   Compiling codex-utils-cache v0.177.3 (${LINUX_USER_HOME}/codex-source-0.177.3-linux/codex-rs/utils/cache)
+   Compiling rama-core v0.3.0-alpha.4
+   Compiling hickory-proto v0.25.2
+   Compiling tokio-stream v0.1.18
+   Compiling codex-async-utils v0.177.3 (${LINUX_USER_HOME}/codex-source-0.177.3-linux/codex-rs/async-utils)
+   Compiling aws-smithy-async v1.2.14
+   Compiling gix-zlib v0.3.0
+   Compiling codex-utils-image v0.177.3 (${LINUX_USER_HOME}/codex-source-0.177.3-linux/codex-rs/utils/image)
+   Compiling aws-smithy-runtime-api v1.12.0
+   Compiling gix-revwalk v0.37.0
+   Compiling der-parser v10.0.0
+   Compiling gix-command v0.12.0
+   Compiling gix-packetline v0.24.0
+   Compiling serde_html_form v0.3.2
+   Compiling x509-parser v0.18.1
+   Compiling gix-transport v0.61.0
+   Compiling gix-pack v0.76.0
+   Compiling tokio-test v0.4.5
+   Compiling rama-http-types v0.3.0-alpha.4
+   Compiling gix-shallow v0.15.0
+   Compiling gix-glob v0.29.0
+   Compiling hickory-resolver v0.25.2
+   Compiling hyper v1.11.1
+   Compiling tokio-rustls v0.26.4
+   Compiling codex-utils-rustls-provider v0.177.3 (${LINUX_USER_HOME}/codex-source-0.177.3-linux/codex-rs/utils/rustls-provider)
+   Compiling gix-config-value v0.21.0
+   Compiling portable-pty v0.9.0
+   Compiling gix-protocol v0.67.0
+   Compiling rcgen v0.14.9
+   Compiling gix-config v0.62.0
+   Compiling gix-odb v0.86.0
+   Compiling aws-smithy-http v0.62.6
+   Compiling hyper-util v0.1.20
+   Compiling rama-net v0.3.0-alpha.4
+   Compiling aws-credential-types v1.2.11
+   Compiling zstd-safe v7.2.4
+   Compiling gix-traverse v0.63.0
+   Compiling gix-revision v0.51.0
+   Compiling gix-discover v0.57.0
+   Compiling zstd v0.13.3
+   Compiling gix-diff v0.69.0
+   Compiling gix-refspec v0.47.0
+   Compiling compression-codecs v0.4.39
+   Compiling simple_asn1 v0.6.4
+   Compiling prost-derive v0.14.3
+   Compiling unicode-general-category v1.1.0
+   Compiling async-compression v0.4.44
+   Compiling gix v0.89.0
+   Compiling hyper-rustls v0.27.7
+   Compiling hyper-tls v0.6.0
+   Compiling hyper-timeout v0.5.2
+   Compiling tower-http v0.6.8
+   Compiling tonic v0.14.3
+   Compiling jsonwebtoken v9.3.1
+   Compiling aws-sigv4 v1.3.7
+   Compiling codex-utils-pty v0.177.3 (${LINUX_USER_HOME}/codex-source-0.177.3-linux/codex-rs/utils/pty)
+   Compiling codex-utils-home-dir v0.177.3 (${LINUX_USER_HOME}/codex-source-0.177.3-linux/codex-rs/utils/home-dir)
+   Compiling codex-utils-process v0.177.3 (${LINUX_USER_HOME}/codex-source-0.177.3-linux/codex-rs/utils/process)
+   Compiling codex-utils-path v0.177.3 (${LINUX_USER_HOME}/codex-source-0.177.3-linux/codex-rs/utils/path-utils)
+   Compiling reqwest v0.12.28
+   Compiling prost v0.14.3
+   Compiling tonic-prost v0.14.3
+   Compiling codex-http-client v0.177.3 (${LINUX_USER_HOME}/codex-source-0.177.3-linux/codex-rs/http-client)
+   Compiling rama-dns v0.3.0-alpha.4
+   Compiling rama-http-headers v0.3.0-alpha.4
+   Compiling rama-unix v0.3.0-alpha.4
+   Compiling rama-udp v0.3.0-alpha.4
+   Compiling rama-tls-rustls v0.3.0-alpha.4
+   Compiling codex-protocol v0.177.3 (${LINUX_USER_HOME}/codex-source-0.177.3-linux/codex-rs/protocol)
+   Compiling codex-client v0.177.3 (${LINUX_USER_HOME}/codex-source-0.177.3-linux/codex-rs/codex-client)
+   Compiling rama-http v0.3.0-alpha.4
+   Compiling rama-tcp v0.3.0-alpha.4
+   Compiling rama-socks5 v0.3.0-alpha.4
+   Compiling rama-http-core v0.3.0-alpha.4
+   Compiling rama-http-backend v0.3.0-alpha.4
+   Compiling codex-network-proxy v0.177.3 (${LINUX_USER_HOME}/codex-source-0.177.3-linux/codex-rs/network-proxy)
+   Compiling codex-file-system v0.177.3 (${LINUX_USER_HOME}/codex-source-0.177.3-linux/codex-rs/file-system)
+   Compiling codex-features v0.177.3 (${LINUX_USER_HOME}/codex-source-0.177.3-linux/codex-rs/features)
+   Compiling codex-model-provider-info v0.177.3 (${LINUX_USER_HOME}/codex-source-0.177.3-linux/codex-rs/model-provider-info)
+   Compiling codex-git-utils v0.177.3 (${LINUX_USER_HOME}/codex-source-0.177.3-linux/codex-rs/git-utils)
+   Compiling codex-config v0.177.3 (${LINUX_USER_HOME}/codex-source-0.177.3-linux/codex-rs/config)
+   Compiling codex-config-schema v0.177.3 (${LINUX_USER_HOME}/codex-source-0.177.3-linux/codex-rs/config-schema)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3m 49s
+     Running `${LINUX_USER_HOME}/codex-source-0.156.1/codex-rs/target/debug/codex-write-config-schema`

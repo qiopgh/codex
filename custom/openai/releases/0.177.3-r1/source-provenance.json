@@ -1,0 +1,13 @@
+{
+  "official_repository": "https://github.com/openai/codex",
+  "official_tag": "rust-v0.177.3",
+  "official_source_commit": "58a34cdec07973026e933ce8ee6d436df11d22b9",
+  "custom_source_commit": "24708d2f7e8a885af2e823d838773c672b7e6a1b",
+  "custom_source_tree": "a6f3b5ec657ea08deb33e3a6606728fc0481cbe6",
+  "custom_branch": "custom/openai-0.177.3-r1",
+  "custom_tag": "custom-v0.177.3-openai-r1",
+  "source_matches_validated_files": true,
+  "patch_sha256": "fee7f957ec0ef96812c820a6ead9dafd51ccdc2aecb42a49ea9abdf2979b1e35",
+  "linux_sql": "LF",
+  "windows_sql": "独立准备 CRLF，未写入公共源码分支"
+}
